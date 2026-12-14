@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
+<meta name="game-build" content="f449ecf-dirty.cdb578c6">
 <title>BLACKOUT</title>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #05070c; overscroll-behavior: none; }
@@ -38,8 +39,8 @@
   const canvas = $("game");
   const touch = matchMedia("(pointer: coarse)").matches;
   $("help").innerHTML = touch
-    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등<br>돋보기는 수색, 화살표는 줍기, 하트는 소생(길게), 십자는 붕대, 시계는 시간 넘기기(테스트용)"
-    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등<br>E 수색·줍기·소생(길게), Q 붕대, G 붕대 나누기, T 시간 넘기기(테스트용)";
+    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등<br>돋보기는 수색, 화살표는 줍기, 하트는 소생(길게), 십자는 붕대, 시계는 시간 넘기기(테스트용)<br>왼쪽 구석의 버그는 지금 상태를 복사"
+    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등<br>E 수색·줍기·소생(길게), Q 붕대, G 붕대 나누기, T 시간 넘기기(테스트용)<br>F10 버그 정보 복사";
   if (touch) $("start").textContent = "가로 전체 화면으로 시작";
 
   function fail(text) {
@@ -51,6 +52,8 @@
 
   // 길게 눌렀을 때 뜨는 메뉴가 조작을 끊지 않게 한다.
   addEventListener("contextmenu", event => event.preventDefault());
+  // 브라우저가 F10으로 메뉴를 여는 것을 막는다.
+  addEventListener("keydown", event => { if (event.key === "F10") event.preventDefault(); });
 
   $("start").onclick = async () => {
     $("cover").hidden = true;
@@ -64,17 +67,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/b8d1ad6c1e9d60ed1e39567f605e2fea.loader.js";
+  script.src = "Build/4b5735b97e35af7f38960392158b5b6c.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/0c1af9b9b34d5e14b5914dadab963e0a.data.unityweb",
-    frameworkUrl: "Build/980f60b58b1fbd5c5464df1eb1ae7acb.framework.js.unityweb",
-    codeUrl: "Build/55db7ddb77e8d3b20068c11388471f18.wasm.unityweb",
+    dataUrl: "Build/eabf2f10b654e083decaa0665aa33f34.data.unityweb",
+    frameworkUrl: "Build/c45d6b5d8edf0a191d7e7c3bb63b32ff.framework.js.unityweb",
+    codeUrl: "Build/23ccbc6e14f8c39e1b401d74e77cc635.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "0.1.0",
+    productVersion: "f449ecf-dirty.cdb578c6",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
