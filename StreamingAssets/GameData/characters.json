@@ -11,7 +11,8 @@
       "startingItems": ["crowbar", "bandage"],
       "passiveModifiers": [
         { "stat": "search_speed", "op": "percent", "value": 25 },
-        { "stat": "melee_stamina", "op": "percent", "value": -15 }
+        { "stat": "melee_stamina", "op": "percent", "value": -15 },
+        { "stat": "poison_damage", "op": "percent", "value": -40 }
       ]
     },
     {

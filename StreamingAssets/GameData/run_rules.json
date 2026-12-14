@@ -1,6 +1,7 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 5,
   "repair": { "panels": 2, "minGapM": 90, "holdSec": 6.0, "reachM": 2.0, "noiseM": 18 },
+  "lockdown": { "minGapM": 40 },
   "ammoBox": { "refillPercent": 50 },
   "search": [
     { "category": "mart_24h", "nameKo": "편의점", "lootSpot": "general_container", "reward": "supply", "searchSec": 2.0, "noiseM": 6, "alarmM": 0, "ammoBoxPercent": 35 },
@@ -17,11 +18,16 @@
   "partyScale": [0.7, 1.0, 1.35, 1.7],
   "factors": {
     "nightBrightness": [38, 28, 20, 12],
+    "moveNoisePercent": [100, 100, 85, 85],
+    "lightRangePercent": [100, 100, 100, 85],
     "walkers": [16, 24, 32, 40],
     "screamers": [1, 1, 2, 3],
     "shadows": [0, 1, 2, 3],
+    "juggernauts": [0, 0, 1, 2],
+    "spitters": [0, 1, 1, 2],
     "commonWeightPercent": [70, 100, 130, 160],
     "bandageBonus": [1, 0, -1, -2],
+    "blockades": [0, 1, 2, 3],
     "holdSec": [45, 60, 75, 90]
   },
   "extraction": { "openSec": 300, "radiusM": 4, "flareNoiseM": 28, "waveSec": 12, "waveSize": [3, 4, 5, 6] }

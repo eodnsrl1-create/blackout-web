@@ -38,28 +38,28 @@
       "abilityParams": { "meleeDamage": 28, "attackRangeM": 1.2, "stunSec": 1.0, "weakSec": 3.0, "lightRangeM": 12, "lightHalfAngleDeg": 26, "weakDamagePercent": 40 }
     },
     {
-      "id": "sieger",
+      "id": "juggernaut",
       "nameKo": "공성자",
       "kind": "special",
-      "mvpActive": false,
-      "hp": 420,
+      "mvpActive": true,
+      "hp": 260,
       "speed": 1.2,
-      "chaseSpeed": 1.2,
-      "telegraphSec": 1.5,
-      "triggerRadiusM": 14,
-      "abilityParams": { "chargeRangeM": 8, "barricadeDamage": 150, "playerDamage": 45 }
+      "chaseSpeed": 2.4,
+      "telegraphSec": 1.4,
+      "triggerRadiusM": 12,
+      "abilityParams": { "meleeDamage": 55, "attackRangeM": 1.4, "cooldownSec": 12, "chargeMinM": 3, "chargeMaxM": 8, "chargeDistanceM": 9, "chargeSpeed": 10, "chargeRadiusM": 0.9, "fencePercent": 300, "frontArmorPercent": 50, "frontHalfAngleDeg": 60 }
     },
     {
-      "id": "spore",
+      "id": "spitter",
       "nameKo": "포자체",
       "kind": "special",
-      "mvpActive": false,
-      "hp": 110,
+      "mvpActive": true,
+      "hp": 90,
       "speed": 1.4,
-      "chaseSpeed": 1.4,
+      "chaseSpeed": 2.5,
       "telegraphSec": 1.2,
-      "triggerRadiusM": 7,
-      "abilityParams": { "cloudRadiusM": 4, "cloudSec": 8, "damagePerSec": 6 }
+      "triggerRadiusM": 12,
+      "abilityParams": { "meleeDamage": 25, "attackRangeM": 1.2, "cooldownSec": 8, "spitMinM": 2.5, "spitMaxM": 12, "flightSec": 0.4, "poolRadiusM": 3, "poolSec": 5, "poolDamagePerSec": 12 }
     }
   ]
 }

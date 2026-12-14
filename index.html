@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="00e4d1d-dirty.d676d385">
+<meta name="game-build" content="847a29c-dirty.6a9dc2cf">
 <title>BLACKOUT</title>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #05070c; overscroll-behavior: none; }
@@ -70,17 +70,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/f3107607af2110966a4bb7dab0265607.loader.js";
+  script.src = "Build/61cfa0604da627af98cd68a6d7d21f28.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/7429725c8b6dda00774a8a322497d677.data.unityweb",
-    frameworkUrl: "Build/fe097a0e85bf0f3d759b54fc5049f91f.framework.js.unityweb",
-    codeUrl: "Build/1be5ff891243f5efa2bbce610d474115.wasm.unityweb",
+    dataUrl: "Build/ad4c188803e456e7f6a672d20ed8ebb5.data.unityweb",
+    frameworkUrl: "Build/712af06a402ce49bca0310f71d7b8d38.framework.js.unityweb",
+    codeUrl: "Build/a03d4647a3385a96d0b504a8acb403bf.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "00e4d1d-dirty.d676d385",
+    productVersion: "847a29c-dirty.6a9dc2cf",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })

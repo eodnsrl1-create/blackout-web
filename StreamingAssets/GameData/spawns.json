@@ -1,8 +1,21 @@
 {
-  "schemaVersion": 3,
+  "schemaVersion": 4,
   "playerSpawns": [[177.5, 75.5], [175.9, 75.5], [177.5, 77.1], [175.9, 77.1]],
   "extraction": [201.5, 75.5],
   "panels": [[141.5, 115.5], [139.5, -76.5], [206.5, -11.5], [61.5, 66.5], [33.5, 36.5], [166.5, 5.5]],
+  "blockades": [
+    { "min": [46, -53], "size": [8, 2], "kind": "fence" },
+    { "min": [4, 12], "size": [6, 2], "kind": "barrier" },
+    { "min": [72, 17], "size": [11, 2], "kind": "car" },
+    { "min": [101, -28], "size": [9, 2], "kind": "car" },
+    { "min": [109, -70], "size": [12, 2], "kind": "fence" },
+    { "min": [99, 3], "size": [6, 2], "kind": "barrier" },
+    { "min": [80, 96], "size": [2, 6], "kind": "barrier" },
+    { "min": [26, -69], "size": [2, 7], "kind": "fence" },
+    { "min": [95, -64], "size": [2, 3], "kind": "barrier" },
+    { "min": [38, 72], "size": [8, 2], "kind": "car" },
+    { "min": [148, -57], "size": [6, 2], "kind": "barrier" }
+  ],
   "waves": [[177.5, 92.5], [221.5, 61.5], [166.5, 77.5], [222.5, 82.5], [178.5, 90.5], [207.5, 57.5], [175.5, 64.5], [219.5, 58.5]],
   "walkers": [
     { "position": [200.5, 74.5], "facing": [1, 0] },
@@ -36,7 +49,7 @@
     { "position": [39.5, 35.5], "facing": [1, 1] },
     { "position": [180.5, 15.5], "facing": [-1, -1] },
     { "position": [108.5, -33.5], "facing": [1, -1] },
-    { "position": [84.5, 97.5], "facing": [0, -1] },
+    { "position": [93.5, 104.5], "facing": [0, -1] },
     { "position": [104.5, -88.5], "facing": [-1, -1] },
     { "position": [73.5, 51.5], "facing": [-1, 0] },
     { "position": [134.5, 3.5], "facing": [0, 1] },
@@ -56,7 +69,7 @@
     { "position": [25.5, -93.5], "facing": [1, 1] },
     { "position": [9.5, 57.5], "facing": [-1, 0] },
     { "position": [-18.5, 98.5], "facing": [1, -1] },
-    { "position": [7.5, 14.5], "facing": [1, 0] },
+    { "position": [115.5, 91.5], "facing": [1, 1] },
     { "position": [202.5, 61.5], "facing": [1, 0] },
     { "position": [200.5, -11.5], "facing": [0, 1] },
     { "position": [63.5, 75.5], "facing": [-1, -1] },
@@ -81,7 +94,15 @@
   ],
   "shadows": [
     { "position": [112.5, -54.5], "facing": [1, 1] },
-    { "position": [84.5, 93.5], "facing": [1, -1] },
+    { "position": [58.5, 113.5], "facing": [-1, 1] },
     { "position": [119.5, 15.5], "facing": [1, 0] }
+  ],
+  "juggernauts": [
+    { "position": [72.5, 48.5], "facing": [1, -1] },
+    { "position": [80.5, -38.5], "facing": [1, -1] }
+  ],
+  "spitters": [
+    { "position": [113.5, -10.5], "facing": [-1, 1] },
+    { "position": [91.5, 113.5], "facing": [1, -1] }
   ]
 }
