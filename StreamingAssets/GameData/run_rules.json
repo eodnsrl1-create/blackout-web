@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "requiredSearches": 2,
   "search": [
     { "category": "mart_24h", "nameKo": "편의점", "lootSpot": "general_container", "reward": "supply", "searchSec": 2.0, "noiseM": 6, "alarmM": 0 },
@@ -9,6 +9,10 @@
   ],
   "bandageHealHp": 45,
   "revive": { "bleedOutSec": 45, "reachM": 2.0, "holdSec": 3.0, "hp": 40, "noiseM": 6 },
+  "flashlight": { "fullSec": 240, "rechargeSec": 180, "restartPercent": 10 },
+  "barricade": { "buildSec": 1.5, "noiseM": 6, "widthM": 2.2, "depthM": 0.5, "aheadM": 1.0, "hp": 140 },
+  "signals": { "cooldownSec": 0.8, "pingNoiseM": 3, "urgentNoiseM": 10, "urgentHoldSec": 0.5, "dangerSec": 4, "reachM": 60 },
+  "bot": { "damagePercent": 60, "intervalPercent": 150, "reactionSec": 0.45, "followMinM": 3, "followMaxM": 4, "returnSec": 60 },
   "partyScale": [0.7, 1.0, 1.35, 1.7],
   "factors": {
     "nightBrightness": [38, 28, 20, 12],

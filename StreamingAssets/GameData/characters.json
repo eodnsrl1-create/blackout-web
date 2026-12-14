@@ -10,8 +10,8 @@
       "stamina": 100,
       "startingItems": ["crowbar", "bandage"],
       "passiveModifiers": [
-        { "stat": "door_breach_speed", "op": "percent", "value": 40 },
-        { "stat": "spore_damage_taken", "op": "percent", "value": -30 }
+        { "stat": "search_speed", "op": "percent", "value": 25 },
+        { "stat": "melee_stamina", "op": "percent", "value": -15 }
       ]
     },
     {
@@ -19,12 +19,14 @@
       "nameKo": "전기 기사",
       "role": "engineer",
       "unlockPhase": "mvp",
-      "hp": 95,
-      "stamina": 105,
-      "startingItems": ["insulated_wrench", "fuse_kit"],
+      "hp": 100,
+      "stamina": 100,
+      "startingItems": ["crowbar", "enhanced_flashlight"],
       "passiveModifiers": [
-        { "stat": "power_repair_speed", "op": "percent", "value": 50 },
-        { "stat": "flashlight_battery", "op": "percent", "value": 25 }
+        { "stat": "flashlight_drain", "op": "percent", "value": -40 },
+        { "stat": "flashlight_range", "op": "percent", "value": 25 },
+        { "stat": "shadow_weak_sec", "op": "flat", "value": 2 },
+        { "stat": "darkness_level", "op": "flat", "value": -1 }
       ]
     },
     {
@@ -34,23 +36,23 @@
       "unlockPhase": "mvp",
       "hp": 110,
       "stamina": 110,
-      "startingItems": ["claw_hammer", "plank_bundle"],
+      "startingItems": ["crowbar", "barricade", "barricade"],
       "passiveModifiers": [
-        { "stat": "barricade_hp", "op": "percent", "value": 40 },
-        { "stat": "barricade_build_speed", "op": "percent", "value": 30 }
+        { "stat": "melee_knockback", "op": "percent", "value": 20 }
       ]
     },
     {
       "id": "pharmacist",
-      "nameKo": "동네 약사",
+      "nameKo": "약사",
       "role": "medic",
       "unlockPhase": "mvp",
-      "hp": 85,
-      "stamina": 95,
-      "startingItems": ["first_aid_kit", "stimulant"],
+      "hp": 95,
+      "stamina": 105,
+      "startingItems": ["crowbar", "bandage", "bandage", "bandage"],
       "passiveModifiers": [
-        { "stat": "heal_amount", "op": "percent", "value": 35 },
-        { "stat": "revive_speed", "op": "percent", "value": 30 }
+        { "stat": "revive_time", "op": "percent", "value": -40 },
+        { "stat": "revive_hp", "op": "flat", "value": 25 },
+        { "stat": "bandage_heal", "op": "percent", "value": 25 }
       ]
     },
     {

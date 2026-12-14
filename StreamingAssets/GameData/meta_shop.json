@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "rewards": { "escaped": 100, "lost": 30, "legendaryEscaped": 100, "legendaryLost": 30, "minRunSec": 60 },
+  "perkCapPercent": 10,
+  "items": [
+    { "id": "skin_navy", "kind": "skin", "nameKo": "남색 작업복", "price": 200, "color": "2F5FB0" },
+    { "id": "skin_forest", "kind": "skin", "nameKo": "숲색 작업복", "price": 200, "color": "3F8A4C" },
+    { "id": "skin_plum", "kind": "skin", "nameKo": "자두색 작업복", "price": 250, "color": "8E4AA8" },
+    { "id": "skin_gold", "kind": "skin", "nameKo": "금빛 작업복", "price": 400, "color": "D9A52B" },
+    { "id": "title_night", "kind": "title", "nameKo": "밤길잡이", "price": 100 },
+    { "id": "title_rescuer", "kind": "title", "nameKo": "구조대원", "price": 150 },
+    { "id": "title_guardian", "kind": "title", "nameKo": "행궁 지킴이", "price": 200 },
+    { "id": "title_dawn", "kind": "title", "nameKo": "새벽을 본 자", "price": 300 },
+    { "id": "filter_white", "kind": "filter", "nameKo": "백색 손전등", "price": 0, "color": "FFF4E0" },
+    { "id": "filter_amber", "kind": "filter", "nameKo": "호박색 손전등", "price": 100, "color": "FFB84D" },
+    { "id": "filter_cold", "kind": "filter", "nameKo": "냉백색 손전등", "price": 100, "color": "BFE0FF" },
+    { "id": "perk_stamina", "kind": "perk", "nameKo": "숨 고르기: 스태미나 회복 +8%", "price": 400, "stat": "stamina_regen", "percent": 8 },
+    { "id": "perk_battery", "kind": "perk", "nameKo": "새 건전지: 손전등 효율 +10%", "price": 400, "stat": "flashlight_battery", "percent": 10 },
+    { "id": "perk_search", "kind": "perk", "nameKo": "익숙한 손길: 수색 속도 +5%", "price": 500, "stat": "search_speed", "percent": 5 }
+  ]
+}

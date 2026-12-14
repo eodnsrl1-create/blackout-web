@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="a048679-dirty.35592e0e">
+<meta name="game-build" content="8666c3d-dirty.9764306b">
 <title>BLACKOUT</title>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #05070c; overscroll-behavior: none; }
@@ -39,8 +39,8 @@
   const canvas = $("game");
   const touch = matchMedia("(pointer: coarse)").matches;
   $("help").innerHTML = touch
-    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등<br>돋보기는 수색, 화살표는 줍기, 하트는 소생(길게), 십자는 붕대, 시계는 시간 넘기기(테스트용)<br>왼쪽 구석의 버그는 지금 상태를 복사"
-    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등<br>E 수색·줍기·소생(길게), Q 붕대, G 붕대 나누기, T 시간 넘기기(테스트용)<br>F10 버그 정보 복사";
+    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등(두 번 누르면 신호)<br>무전기는 핑: 톡 누르면 가리키기, 길게 누르면 긴급, 끌면 손짓<br>돋보기는 수색, 화살표는 줍기, 하트는 소생(길게), 십자는 붕대, 울타리는 바리케이드, 시계는 시간 넘기기(테스트용)<br>왼쪽 구석의 버그는 지금 상태를 복사"
+    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등(두 번 누르면 신호)<br>Q·휠클릭 핑(길게 누르면 긴급), 1~4 손짓, B 바리케이드<br>E 수색·줍기·소생(길게), R 붕대, G 붕대 나누기, T 시간 넘기기(테스트용)<br>F10 버그 정보 복사";
   if (touch) $("start").textContent = "가로 전체 화면으로 시작";
 
   function fail(text) {
@@ -52,6 +52,8 @@
 
   // 길게 눌렀을 때 뜨는 메뉴가 조작을 끊지 않게 한다.
   addEventListener("contextmenu", event => event.preventDefault());
+  // 휠클릭 핑이 브라우저의 자동 스크롤을 켜지 않게 한다.
+  addEventListener("mousedown", event => { if (event.button === 1) event.preventDefault(); });
   // 브라우저가 F10으로 메뉴를 여는 것을 막는다.
   addEventListener("keydown", event => { if (event.key === "F10") event.preventDefault(); });
 
@@ -67,17 +69,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/c56adac818b23bd6f6f0df1feda40112.loader.js";
+  script.src = "Build/3220e68ad53892e6f9facce3df970773.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/8c4cb41661967e27838c40d1acb304c7.data.unityweb",
-    frameworkUrl: "Build/d704c12a478accd8fd19fd06e546696a.framework.js.unityweb",
-    codeUrl: "Build/2339fbd8c8b85d57e977258478549303.wasm.unityweb",
+    dataUrl: "Build/e663d0ab7fa98b746d2b8dbdc1607929.data.unityweb",
+    frameworkUrl: "Build/b03ebace47a2e5850302de93b26fd21b.framework.js.unityweb",
+    codeUrl: "Build/c0a5b16cbcbc5ccfd9e9316a8a772617.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "a048679-dirty.35592e0e",
+    productVersion: "8666c3d-dirty.9764306b",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
