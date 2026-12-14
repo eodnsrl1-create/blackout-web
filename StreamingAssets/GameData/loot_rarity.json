@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "rarities": [
+    { "id": "common", "nameKo": "일반", "affixCount": 0, "teamAlert": false, "cinematic": false },
+    { "id": "rare", "nameKo": "희귀", "affixCount": 1, "teamAlert": false, "cinematic": false },
+    { "id": "epic", "nameKo": "영웅", "affixCount": 2, "teamAlert": false, "cinematic": false },
+    { "id": "legendary", "nameKo": "전설", "affixCount": 3, "teamAlert": true, "cinematic": true }
+  ],
+  "tables": {
+    "normal": { "common": 65, "rare": 25, "epic": 8, "legendary": 2 },
+    "highRisk": { "common": 30, "rare": 40, "epic": 22, "legendary": 8 }
+  },
+  "spots": [
+    { "id": "general_container", "nameKo": "일반 수색 지점", "table": "normal" },
+    { "id": "police_armory_locked", "nameKo": "잠긴 치안센터 무기함", "table": "highRisk" },
+    { "id": "emergency_vending", "nameKo": "비상 자판기", "table": "highRisk" }
+  ],
+  "affixes": [
+    { "id": "damage", "nameKo": "피해량", "unit": "percent", "min": 5, "max": 25, "step": 5, "minRarity": "rare", "weight": 12 },
+    { "id": "fire_rate", "nameKo": "공격 속도", "unit": "percent", "min": 5, "max": 20, "step": 5, "minRarity": "rare", "weight": 12 },
+    { "id": "reload_speed", "nameKo": "재장전 속도", "unit": "percent", "min": 10, "max": 30, "step": 5, "minRarity": "rare", "weight": 10 },
+    { "id": "magazine_size", "nameKo": "탄창 용량", "unit": "percent", "min": 10, "max": 40, "step": 10, "minRarity": "rare", "weight": 10 },
+    { "id": "noise_reduction", "nameKo": "소음 감소", "unit": "percent", "min": 10, "max": 40, "step": 10, "minRarity": "rare", "weight": 8 },
+    { "id": "durability", "nameKo": "내구도", "unit": "percent", "min": 15, "max": 45, "step": 15, "minRarity": "rare", "weight": 8 },
+    { "id": "stagger", "nameKo": "경직 확률", "unit": "percent", "min": 10, "max": 30, "step": 5, "minRarity": "epic", "weight": 6 },
+    { "id": "special_damage", "nameKo": "특수 좀비 피해", "unit": "percent", "min": 15, "max": 40, "step": 5, "minRarity": "epic", "weight": 6 },
+    { "id": "pierce", "nameKo": "관통", "unit": "flat", "min": 1, "max": 2, "step": 1, "minRarity": "legendary", "weight": 4 },
+    { "id": "kill_heal", "nameKo": "처치 시 회복", "unit": "flat", "min": 2, "max": 6, "step": 2, "minRarity": "legendary", "weight": 4 }
+  ],
+  "legendaryRefund": {
+    "runDurationSec": 900,
+    "keepAfterRun": false,
+    "currency": "blackout_token",
+    "amountExtracted": 100,
+    "amountWiped": 30
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "playerSpawns": [[177.5, 75.5], [175.9, 75.5], [177.5, 77.1], [175.9, 77.1]],
+  "extraction": [201.5, 75.5],
+  "walkers": [
+    { "position": [200.5, 74.5], "facing": [1, 0] },
+    { "position": [203.5, 78.5], "facing": [0, 1] },
+    { "position": [205.5, 71.5], "facing": [1, -1] },
+    { "position": [208.5, 75.5], "facing": [0, -1] },
+    { "position": [200.5, 82.5], "facing": [1, 1] },
+    { "position": [163.5, 79.5], "facing": [-1, 0] },
+    { "position": [167.5, 91.5], "facing": [0, 1] },
+    { "position": [165.5, 64.5], "facing": [-1, -1] },
+    { "position": [102.5, -33.5], "facing": [1, 0] },
+    { "position": [96.5, -52.5], "facing": [0, -1] },
+    { "position": [83.5, -38.5], "facing": [-1, 0] },
+    { "position": [90.5, 110.5], "facing": [1, 0] },
+    { "position": [71.5, 115.5], "facing": [-1, 0] },
+    { "position": [84.5, 124.5], "facing": [0, 1] },
+    { "position": [104.5, -91.5], "facing": [1, 0] },
+    { "position": [82.5, -96.5], "facing": [-1, 0] },
+    { "position": [97.5, -105.5], "facing": [0, -1] },
+    { "position": [100.5, 53.5], "facing": [1, 0] },
+    { "position": [72.5, 50.5], "facing": [-1, 0] },
+    { "position": [106.5, 39.5], "facing": [1, -1] },
+    { "position": [68.5, 37.5], "facing": [-1, -1] },
+    { "position": [91.5, 27.5], "facing": [0, -1] },
+    { "position": [88.5, 61.5], "facing": [0, 1] },
+    { "position": [108.5, 47.5], "facing": [1, 0] }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "regions": [
+    {
+      "code": "HG",
+      "nameKo": "수원 행궁동",
+      "country": "KR",
+      "difficultyStars": 2,
+      "budgetMin": 17,
+      "budgetMax": 26,
+      "mainMissionId": "hg_restore_sluice_power",
+      "extractionType": "fortress_gate"
+    },
+    {
+      "code": "YD",
+      "nameKo": "부산 영도",
+      "country": "KR",
+      "difficultyStars": 3,
+      "budgetMin": 17,
+      "budgetMax": 27,
+      "mainMissionId": "yd_light_the_harbor",
+      "extractionType": "harbor_boat"
+    },
+    {
+      "code": "SS",
+      "nameKo": "서울 성수동",
+      "country": "KR",
+      "difficultyStars": 3,
+      "budgetMin": 17,
+      "budgetMax": 27,
+      "mainMissionId": "ss_restart_factory_generator",
+      "extractionType": "rooftop_helicopter"
+    },
+    {
+      "code": "TK",
+      "nameKo": "도쿄 시모키타자와",
+      "country": "JP",
+      "difficultyStars": 3,
+      "budgetMin": 17,
+      "budgetMax": 27,
+      "mainMissionId": "tk_reopen_rail_crossing",
+      "extractionType": "rail_car"
+    },
+    {
+      "code": "VN",
+      "nameKo": "베네치아 운하",
+      "country": "IT",
+      "difficultyStars": 4,
+      "budgetMin": 18,
+      "budgetMax": 28,
+      "mainMissionId": "vn_close_flood_gates",
+      "extractionType": "canal_boat"
+    },
+    {
+      "code": "BK",
+      "nameKo": "뉴욕 브루클린",
+      "country": "US",
+      "difficultyStars": 5,
+      "budgetMin": 18,
+      "budgetMax": 28,
+      "mainMissionId": "bk_power_the_bridge",
+      "extractionType": "bridge_convoy"
+    }
+  ]
+}

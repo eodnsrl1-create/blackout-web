@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "characters": [
+    {
+      "id": "firefighter",
+      "nameKo": "소방관",
+      "role": "breacher",
+      "unlockPhase": "mvp",
+      "hp": 120,
+      "stamina": 100,
+      "startingItems": ["crowbar", "bandage"],
+      "passiveModifiers": [
+        { "stat": "door_breach_speed", "op": "percent", "value": 40 },
+        { "stat": "spore_damage_taken", "op": "percent", "value": -30 }
+      ]
+    },
+    {
+      "id": "electrician",
+      "nameKo": "전기 기사",
+      "role": "engineer",
+      "unlockPhase": "mvp",
+      "hp": 95,
+      "stamina": 105,
+      "startingItems": ["insulated_wrench", "fuse_kit"],
+      "passiveModifiers": [
+        { "stat": "power_repair_speed", "op": "percent", "value": 50 },
+        { "stat": "flashlight_battery", "op": "percent", "value": 25 }
+      ]
+    },
+    {
+      "id": "carpenter",
+      "nameKo": "목수",
+      "role": "fortifier",
+      "unlockPhase": "mvp",
+      "hp": 110,
+      "stamina": 110,
+      "startingItems": ["claw_hammer", "plank_bundle"],
+      "passiveModifiers": [
+        { "stat": "barricade_hp", "op": "percent", "value": 40 },
+        { "stat": "barricade_build_speed", "op": "percent", "value": 30 }
+      ]
+    },
+    {
+      "id": "pharmacist",
+      "nameKo": "동네 약사",
+      "role": "medic",
+      "unlockPhase": "mvp",
+      "hp": 85,
+      "stamina": 95,
+      "startingItems": ["first_aid_kit", "stimulant"],
+      "passiveModifiers": [
+        { "stat": "heal_amount", "op": "percent", "value": 35 },
+        { "stat": "revive_speed", "op": "percent", "value": 30 }
+      ]
+    },
+    {
+      "id": "baseball_coach",
+      "nameKo": "야구부 코치",
+      "role": "bruiser",
+      "unlockPhase": "v0.2",
+      "hp": 115,
+      "stamina": 120,
+      "startingItems": ["baseball_bat", "whistle"],
+      "passiveModifiers": [
+        { "stat": "melee_knockback", "op": "percent", "value": 35 },
+        { "stat": "throw_range", "op": "percent", "value": 30 }
+      ]
+    },
+    {
+      "id": "delivery_rider",
+      "nameKo": "배달 라이더",
+      "role": "scout",
+      "unlockPhase": "v0.2",
+      "hp": 85,
+      "stamina": 140,
+      "startingItems": ["bike_helmet", "energy_drink"],
+      "passiveModifiers": [
+        { "stat": "move_speed", "op": "percent", "value": 12 },
+        { "stat": "carry_slots", "op": "flat", "value": 1 }
+      ]
+    },
+    {
+      "id": "store_clerk",
+      "nameKo": "편의점 알바",
+      "role": "scavenger",
+      "unlockPhase": "v0.2",
+      "hp": 90,
+      "stamina": 110,
+      "startingItems": ["box_cutter", "canned_food"],
+      "passiveModifiers": [
+        { "stat": "search_speed", "op": "percent", "value": 35 },
+        { "stat": "food_effect", "op": "percent", "value": 25 }
+      ]
+    },
+    {
+      "id": "reserve_instructor",
+      "nameKo": "예비군 조교",
+      "role": "marksman",
+      "unlockPhase": "v0.2",
+      "hp": 100,
+      "stamina": 105,
+      "startingItems": ["signal_flare", "ammo_pouch"],
+      "passiveModifiers": [
+        { "stat": "reload_speed", "op": "percent", "value": 25 },
+        { "stat": "recoil", "op": "percent", "value": -20 }
+      ]
+    }
+  ]
+}
