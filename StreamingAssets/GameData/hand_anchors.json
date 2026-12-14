@@ -16,6 +16,9 @@
     { "id": "service_pistol", "grip": [13, 10], "muzzleOffset": [11, 4] },
     { "id": "pump_shotgun", "grip": [15, 10], "muzzleOffset": [23, 3] },
     { "id": "flamethrower", "grip": [16, 12], "muzzleOffset": [23, 2] },
-    { "id": "legend_dokkaebi_bat", "grip": [11, 12], "muzzleOffset": [20, 0] }
+    { "id": "legend_dokkaebi_bat", "grip": [11, 12], "muzzleOffset": [20, 0] },
+    { "id": "legend_searchlight", "grip": [16, 11], "muzzleOffset": [20, 1] },
+    { "id": "chainsaw", "grip": [14, 10], "muzzleOffset": [22, 0] },
+    { "id": "crossbow", "grip": [15, 10], "muzzleOffset": [20, 4] }
   ]
 }

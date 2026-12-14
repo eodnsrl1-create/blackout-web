@@ -26,7 +26,8 @@
         { "stat": "flashlight_drain", "op": "percent", "value": -40 },
         { "stat": "flashlight_range", "op": "percent", "value": 25 },
         { "stat": "shadow_weak_sec", "op": "flat", "value": 2 },
-        { "stat": "darkness_level", "op": "flat", "value": -1 }
+        { "stat": "darkness_level", "op": "flat", "value": -1 },
+        { "stat": "repair_speed", "op": "percent", "value": 50 }
       ]
     },
     {

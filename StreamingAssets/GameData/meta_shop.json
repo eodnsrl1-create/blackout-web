@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "rewards": { "escaped": 100, "lost": 30, "legendaryEscaped": 100, "legendaryLost": 30, "minRunSec": 60 },
+  "schemaVersion": 2,
+  "rewards": { "escaped": 100, "lostPerMinute": 2, "lostMax": 30, "legendaryEscaped": 100, "legendaryLost": 30, "minRunSec": 60 },
   "perkCapPercent": 10,
   "items": [
     { "id": "skin_navy", "kind": "skin", "nameKo": "남색 작업복", "price": 200, "color": "2F5FB0" },

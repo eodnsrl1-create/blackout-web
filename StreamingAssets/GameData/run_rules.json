@@ -1,11 +1,12 @@
 {
-  "schemaVersion": 3,
-  "requiredSearches": 2,
+  "schemaVersion": 4,
+  "repair": { "holdSec": 6.0, "reachM": 2.0, "noiseM": 18 },
+  "ammoBox": { "refillPercent": 50 },
   "search": [
-    { "category": "mart_24h", "nameKo": "편의점", "lootSpot": "general_container", "reward": "supply", "searchSec": 2.0, "noiseM": 6, "alarmM": 0 },
-    { "category": "pharmacy", "nameKo": "약국", "lootSpot": "general_container", "reward": "medicine", "searchSec": 2.0, "noiseM": 6, "alarmM": 0 },
-    { "category": "police_box", "nameKo": "치안센터 무기함", "lootSpot": "police_armory_locked", "reward": "weapon", "searchSec": 5.0, "noiseM": 0, "alarmM": 28 },
-    { "category": "vending_machine", "nameKo": "자판기", "lootSpot": "vending_machine", "reward": "snack", "searchSec": 1.5, "noiseM": 5, "alarmM": 0 }
+    { "category": "mart_24h", "nameKo": "편의점", "lootSpot": "general_container", "reward": "supply", "searchSec": 2.0, "noiseM": 6, "alarmM": 0, "ammoBoxPercent": 35 },
+    { "category": "pharmacy", "nameKo": "약국", "lootSpot": "general_container", "reward": "medicine", "searchSec": 2.0, "noiseM": 6, "alarmM": 0, "ammoBoxPercent": 0 },
+    { "category": "police_box", "nameKo": "치안센터 무기함", "lootSpot": "police_armory_locked", "reward": "weapon", "searchSec": 5.0, "noiseM": 0, "alarmM": 28, "ammoBoxPercent": 60 },
+    { "category": "vending_machine", "nameKo": "자판기", "lootSpot": "vending_machine", "reward": "snack", "searchSec": 1.5, "noiseM": 5, "alarmM": 0, "ammoBoxPercent": 35 }
   ],
   "bandageHealHp": 45,
   "revive": { "bleedOutSec": 45, "reachM": 2.0, "holdSec": 3.0, "hp": 40, "noiseM": 6 },
