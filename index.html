@@ -38,8 +38,8 @@
   const canvas = $("game");
   const touch = matchMedia("(pointer: coarse)").matches;
   $("help").innerHTML = touch
-    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등<br>돋보기는 수색, 십자는 붕대, 시계는 시간 넘기기(테스트용)"
-    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등<br>E 수색, Q 붕대, T 시간 넘기기(테스트용)";
+    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 작은 버튼은 질주, 웅크리기, 손전등<br>돋보기는 수색, 화살표는 줍기, 하트는 소생(길게), 십자는 붕대, 시계는 시간 넘기기(테스트용)"
+    : "WASD 이동, 마우스 조준, 좌클릭 공격, Shift 질주, Ctrl/C 웅크리기, F 손전등<br>E 수색·줍기·소생(길게), Q 붕대, G 붕대 나누기, T 시간 넘기기(테스트용)";
   if (touch) $("start").textContent = "가로 전체 화면으로 시작";
 
   function fail(text) {
@@ -64,13 +64,13 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/1c3f31959a778ec9efc14f354c748f92.loader.js";
+  script.src = "Build/b8d1ad6c1e9d60ed1e39567f605e2fea.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/8ee6c014c8142d471aeb3f13991be648.data.unityweb",
-    frameworkUrl: "Build/3430a2468e6d306c430f1dcaf7182a7f.framework.js.unityweb",
-    codeUrl: "Build/8b3415d22f50ecfa8ce6c83b900ab31b.wasm.unityweb",
+    dataUrl: "Build/0c1af9b9b34d5e14b5914dadab963e0a.data.unityweb",
+    frameworkUrl: "Build/980f60b58b1fbd5c5464df1eb1ae7acb.framework.js.unityweb",
+    codeUrl: "Build/55db7ddb77e8d3b20068c11388471f18.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",

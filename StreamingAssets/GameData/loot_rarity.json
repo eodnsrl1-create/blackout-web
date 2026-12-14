@@ -13,7 +13,8 @@
   "spots": [
     { "id": "general_container", "nameKo": "일반 수색 지점", "table": "normal" },
     { "id": "police_armory_locked", "nameKo": "잠긴 치안센터 무기함", "table": "highRisk" },
-    { "id": "emergency_vending", "nameKo": "비상 자판기", "table": "highRisk" }
+    { "id": "emergency_vending", "nameKo": "비상 자판기", "table": "highRisk" },
+    { "id": "vending_machine", "nameKo": "길가 자판기", "table": "normal" }
   ],
   "affixes": [
     { "id": "damage", "nameKo": "피해량", "unit": "percent", "min": 5, "max": 25, "step": 5, "minRarity": "rare", "weight": 12 },

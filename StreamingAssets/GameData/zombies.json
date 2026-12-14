@@ -21,9 +21,9 @@
       "hp": 70,
       "speed": 1.9,
       "chaseSpeed": 1.9,
-      "telegraphSec": 1.3,
+      "telegraphSec": 1.5,
       "triggerRadiusM": 12,
-      "abilityParams": { "alertRadiusM": 35, "cooldownSec": 20, "summonCount": 6 }
+      "abilityParams": { "meleeDamage": 15, "attackRangeM": 1.2, "alertRadiusM": 25, "cooldownSec": 20 }
     },
     {
       "id": "shadow",
@@ -35,7 +35,7 @@
       "chaseSpeed": 3.8,
       "telegraphSec": 1.0,
       "triggerRadiusM": 9,
-      "abilityParams": { "leapRangeM": 6, "leapDamage": 28, "lightRevealSec": 1.5 }
+      "abilityParams": { "meleeDamage": 28, "attackRangeM": 1.2, "stunSec": 1.0, "weakSec": 3.0, "lightRangeM": 12, "lightHalfAngleDeg": 26, "weakDamagePercent": 40 }
     },
     {
       "id": "sieger",
