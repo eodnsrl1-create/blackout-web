@@ -20,6 +20,6 @@
     { "id": "legend_dokkaebi_bat", "nameKo": "도깨비 방망이", "pool": "D", "kind": "melee", "damage": 70, "rangeM": 2.4, "arcDeg": 110, "intervalSec": 0.55, "stamina": 12, "noiseM": 12, "speedPercent": 0, "knockbackMeters": 2.8, "killStamina": 25 },
     { "id": "legend_searchlight", "nameKo": "군용 서치라이트", "pool": "D", "kind": "beam", "damage": 20, "rangeM": 20, "arcDeg": 104, "intervalSec": 0.50, "ammo": 133, "noiseM": 0, "speedPercent": -10, "knockbackMeters": 0, "burnSec": 2, "burnPerSec": 10, "stunSec": 0.35 },
     { "id": "chainsaw", "nameKo": "전기톱", "pool": "C", "kind": "saw", "damage": 30, "rangeM": 2.1, "arcDeg": 70, "intervalSec": 0.20, "ammo": 100, "ammoPerShot": 2, "noiseM": 26, "speedPercent": -18, "knockbackMeters": 0 },
-    { "id": "crossbow", "nameKo": "사냥용 석궁", "pool": "B", "kind": "hitscan", "damage": 65, "rangeM": 13, "intervalSec": 1.80, "ammo": 10, "ammoNameKo": "화살", "noiseM": 4, "speedPercent": -5, "knockbackMeters": 0.5 }
+    { "id": "crossbow", "nameKo": "사냥용 석궁", "pool": "B", "kind": "hitscan", "damage": 70, "rangeM": 13, "intervalSec": 1.80, "ammo": 10, "ammoNameKo": "화살", "noiseM": 4, "speedPercent": -5, "knockbackMeters": 0.5 }
   ]
 }
