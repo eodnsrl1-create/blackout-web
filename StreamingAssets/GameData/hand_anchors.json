@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "pixelMeters": 0.04,
+  "characters": [
+    { "id": "firefighter", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "electrician", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "carpenter", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "pharmacist", "side": [8, 23], "front": [0, 22], "back": [0, 24] }
+  ],
+  "weapons": [
+    { "id": "crowbar", "grip": [11, 11], "muzzleOffset": [18, 1] },
+    { "id": "combat_knife", "grip": [14, 11], "muzzleOffset": [13, 0] },
+    { "id": "fire_axe", "grip": [11, 11], "muzzleOffset": [19, 2] },
+    { "id": "sledgehammer", "grip": [11, 12], "muzzleOffset": [21, 0] },
+    { "id": "silenced_pistol", "grip": [13, 10], "muzzleOffset": [18, 4] },
+    { "id": "service_pistol", "grip": [13, 10], "muzzleOffset": [11, 4] },
+    { "id": "pump_shotgun", "grip": [15, 10], "muzzleOffset": [23, 3] },
+    { "id": "flamethrower", "grip": [16, 12], "muzzleOffset": [23, 2] },
+    { "id": "legend_dokkaebi_bat", "grip": [11, 12], "muzzleOffset": [20, 0] }
+  ]
+}
