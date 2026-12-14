@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "starter": "crowbar",
+  "draft": { "A": 2, "B": 2, "C": 1, "D": 1 },
+  "rarityDamagePercent": [100, 120, 140, 160],
+  "drops": {
+    "weapon": { "common": "AB", "rare": "AB", "epic": "BC", "legendary": "D" },
+    "supply": { "common": "-", "rare": "AB", "epic": "AB", "legendary": "D" }
+  },
+  "shove": { "id": "shove", "nameKo": "밀치기", "pool": "-", "kind": "melee", "damage": 15, "rangeM": 1.6, "arcDeg": 100, "intervalSec": 0.70, "stamina": 10, "noiseM": 5, "speedPercent": 0, "knockbackMeters": 0.8 },
+  "weapons": [
+    { "id": "crowbar", "nameKo": "빠루", "pool": "A", "kind": "melee", "damage": 35, "rangeM": 2.2, "arcDeg": 100, "intervalSec": 0.55, "stamina": 12, "noiseM": 8, "speedPercent": 0, "knockbackMeters": 1.0 },
+    { "id": "combat_knife", "nameKo": "단검", "pool": "A", "kind": "melee", "damage": 20, "rangeM": 1.4, "arcDeg": 80, "maxTargets": 1, "intervalSec": 0.30, "stamina": 6, "noiseM": 3, "speedPercent": 5, "knockbackMeters": 0, "ambushPercent": 200 },
+    { "id": "fire_axe", "nameKo": "소방 도끼", "pool": "A", "kind": "melee", "damage": 55, "rangeM": 2.5, "arcDeg": 110, "maxTargets": 2, "intervalSec": 0.95, "stamina": 20, "noiseM": 11, "speedPercent": -5, "knockbackMeters": 1.8 },
+    { "id": "sledgehammer", "nameKo": "슬레지해머", "pool": "A", "kind": "melee", "damage": 75, "rangeM": 2.4, "arcDeg": 100, "intervalSec": 1.25, "stamina": 28, "noiseM": 14, "speedPercent": -12, "knockbackMeters": 2.5, "shockwaveM": 3.5, "shockwaveArcDeg": 180 },
+    { "id": "silenced_pistol", "nameKo": "소음기 권총", "pool": "B", "kind": "hitscan", "damage": 32, "rangeM": 11, "intervalSec": 0.38, "ammo": 18, "noiseM": 7, "speedPercent": 0, "knockbackMeters": 0.3 },
+    { "id": "service_pistol", "nameKo": "경찰용 권총", "pool": "B", "kind": "hitscan", "damage": 42, "rangeM": 13, "intervalSec": 0.40, "ammo": 18, "noiseM": 22, "speedPercent": 0, "knockbackMeters": 0.6 },
+    { "id": "pump_shotgun", "nameKo": "펌프 산탄총", "pool": "B", "kind": "cone", "damage": 95, "rangeM": 7, "arcDeg": 40, "maxTargets": 4, "falloffFromM": 2.5, "falloffPercent": 35, "intervalSec": 1.05, "ammo": 8, "noiseM": 28, "speedPercent": -8, "knockbackMeters": 2.2 },
+    { "id": "flamethrower", "nameKo": "화염방사기", "pool": "C", "kind": "flame", "damage": 26, "rangeM": 6.5, "arcDeg": 45, "intervalSec": 0.25, "ammo": 100, "ammoPerShot": 3, "noiseM": 16, "speedPercent": -22, "noSprint": true, "knockbackMeters": 0, "burnSec": 4, "burnPerSec": 10 },
+    { "id": "legend_dokkaebi_bat", "nameKo": "도깨비 방망이", "pool": "D", "kind": "melee", "damage": 70, "rangeM": 2.4, "arcDeg": 110, "intervalSec": 0.55, "stamina": 12, "noiseM": 12, "speedPercent": 0, "knockbackMeters": 2.8, "killStamina": 25 }
+  ]
+}
