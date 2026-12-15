@@ -50,5 +50,9 @@
     "day": { "target": [32, 42], "everySec": [12, 12], "specialPercent": 0 },
     "dusk": { "target": [46, 60], "everySec": [8, 8], "specialPercent": 20 },
     "night": { "target": [65, 85], "everySec": [5, 6], "specialPercent": 15 }
+  },
+  "multiday": {
+    "daySec": 720, "hp": [1.00, 1.18, 1.38, 1.65], "damage": [1.00, 1.12, 1.25, 1.40], "factorSteps": [0, 2, 4, 6],
+    "reward": [1.0, 1.6, 2.4, 3.5], "voteSec": 15, "healPercent": 30, "returnHp": 40
   }
 }
