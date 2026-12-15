@@ -51,6 +51,20 @@
     "dusk": { "target": [46, 60], "everySec": [8, 8], "specialPercent": 20 },
     "night": { "target": [65, 85], "everySec": [5, 6], "specialPercent": 15 }
   },
+  "survival": {
+    "durability": { "wornPercent": 40, "brokenDamagePercent": 60, "brokenKnockbackPercent": 50, "brokenStaminaPercent": 130 },
+    "multiHitPercent": 50,
+    "downed": { "minSec": 25, "maxSec": 90, "riseSec": 2.0, "riseHpPercent": 60, "nightMinLeftSec": 15, "nightMinSec": 3, "nightMaxSec": 12, "cap": 24, "finishStamina": 15 },
+    "ambush": { "percent": 18, "wakeM": 2.5, "noiseM": 8, "riseSec": 1.5, "lightM": 12, "lightHalfDeg": 26 },
+    "scent": { "hpPercent": 40, "radiusM": 4, "trailSec": 10 },
+    "grab": { "sec": 1.5, "frontArcDeg": 120, "escapeStamina": 20 },
+    "frenzy": { "radiusM": 5, "count": 4, "speedPercent": 15, "knockbackPercent": 50 },
+    "light": { "onSightScale": 2.0, "hideM": 2.0 },
+    "push": { "stamina": 15, "cooldownSec": 2.0, "rangeM": 1.8, "arcDeg": 110, "knockbackMeters": 2.0, "stunSec": 1.2, "noiseM": 5 },
+    "bottle": { "max": 2, "chancePercent": 35, "throwM": 10, "noiseM": 18, "lureSec": 6 },
+    "pyre": { "chainM": 2.0, "lightSec": 8 },
+    "door": { "breakSec": 3.5, "reachM": 1.8 }
+  },
   "multiday": {
     "daySec": 720, "hp": [1.00, 1.18, 1.38, 1.65], "damage": [1.00, 1.12, 1.25, 1.40], "factorSteps": [0, 2, 4, 6],
     "reward": [1.0, 1.6, 2.4, 3.5], "voteSec": 15, "healPercent": 30, "returnHp": 40
