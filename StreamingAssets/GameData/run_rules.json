@@ -30,7 +30,7 @@
     "blockades": [0, 1, 2, 3],
     "holdSec": [45, 60, 75, 90]
   },
-  "extraction": { "openSec": 300, "radiusM": 4, "flareNoiseM": 28, "waveSec": 12, "waveSize": [3, 4, 5, 6] },
+  "extraction": { "openSec": 300, "radiusM": 4, "flareNoiseM": 28, "waveSec": 10.2, "waveSize": [3, 4, 5, 6] },
   "act2": {
     "generator": { "holdSec": 35, "reachM": 2.5, "alarmM": 35, "miniWalkers": 4 },
     "penalty": { "atSec": 600, "darkness": 1 },
@@ -43,12 +43,12 @@
   },
   "escape": {
     "waveWalkers": 5, "rageSpeedPercent": 115,
-    "partyWave": [0.56, 1.15, 1.70, 2.25], "partyHp": [0.85, 1.00, 1.18, 1.35], "cap": [55, 62, 69, 75]
+    "partyWave": [0.85, 1.40, 2.00, 2.60], "partyHp": [1.00, 1.05, 1.22, 1.40], "cap": [65, 74, 82, 90]
   },
   "ring": {
     "minM": 26, "maxM": 45, "perTick": 4,
-    "day": { "target": [24, 32], "everySec": [15, 15], "specialPercent": 0 },
-    "dusk": { "target": [36, 48], "everySec": [10, 10], "specialPercent": 20 },
-    "night": { "target": [50, 65], "everySec": [6, 8], "specialPercent": 15 }
+    "day": { "target": [32, 42], "everySec": [12, 12], "specialPercent": 0 },
+    "dusk": { "target": [46, 60], "everySec": [8, 8], "specialPercent": 20 },
+    "night": { "target": [65, 85], "everySec": [5, 6], "specialPercent": 15 }
   }
 }
