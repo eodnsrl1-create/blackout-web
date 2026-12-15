@@ -16,6 +16,10 @@
     { "id": "filter_cold", "kind": "filter", "nameKo": "냉백색 손전등", "price": 100, "color": "BFE0FF" },
     { "id": "perk_stamina", "kind": "perk", "nameKo": "숨 고르기: 스태미나 회복 +8%", "price": 400, "stat": "stamina_regen", "percent": 8 },
     { "id": "perk_battery", "kind": "perk", "nameKo": "새 건전지: 손전등 효율 +10%", "price": 400, "stat": "flashlight_battery", "percent": 10 },
-    { "id": "perk_search", "kind": "perk", "nameKo": "익숙한 손길: 수색 속도 +5%", "price": 500, "stat": "search_speed", "percent": 5 }
+    { "id": "perk_search", "kind": "perk", "nameKo": "익숙한 손길: 수색 속도 +5%", "price": 500, "stat": "search_speed", "percent": 5 },
+    {"id": "char_baseball_coach", "kind": "character", "nameKo": "야구부 코치 해금", "price": 400, "character": "baseball_coach"},
+    {"id": "char_delivery_rider", "kind": "character", "nameKo": "배달 라이더 해금", "price": 400, "character": "delivery_rider"},
+    {"id": "char_mart_clerk", "kind": "character", "nameKo": "편의점 알바 해금", "price": 400, "character": "mart_clerk"},
+    {"id": "char_reserve_instructor", "kind": "character", "nameKo": "예비군 조교 해금", "price": 400, "character": "reserve_instructor"}
   ]
 }

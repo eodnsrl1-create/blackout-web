@@ -8,12 +8,28 @@
       "unlockPhase": "mvp",
       "hp": 120,
       "stamina": 100,
-      "startingItems": ["crowbar", "bandage"],
+      "startingItems": [
+        "crowbar",
+        "bandage"
+      ],
       "passiveModifiers": [
-        { "stat": "search_speed", "op": "percent", "value": 25 },
-        { "stat": "melee_stamina", "op": "percent", "value": -15 },
-        { "stat": "poison_damage", "op": "percent", "value": -40 }
-      ]
+        {
+          "stat": "search_speed",
+          "op": "percent",
+          "value": 25
+        },
+        {
+          "stat": "melee_stamina",
+          "op": "percent",
+          "value": -15
+        },
+        {
+          "stat": "poison_damage",
+          "op": "percent",
+          "value": -40
+        }
+      ],
+      "moveSpeed": 4.2
     },
     {
       "id": "electrician",
@@ -22,15 +38,43 @@
       "unlockPhase": "mvp",
       "hp": 100,
       "stamina": 100,
-      "startingItems": ["crowbar", "enhanced_flashlight"],
+      "startingItems": [
+        "crowbar",
+        "enhanced_flashlight"
+      ],
       "passiveModifiers": [
-        { "stat": "flashlight_drain", "op": "percent", "value": -40 },
-        { "stat": "flashlight_range", "op": "percent", "value": 25 },
-        { "stat": "shadow_weak_sec", "op": "flat", "value": 2 },
-        { "stat": "darkness_level", "op": "flat", "value": -1 },
-        { "stat": "repair_speed", "op": "percent", "value": 50 },
-        { "stat": "device_speed", "op": "percent", "value": 30 }
-      ]
+        {
+          "stat": "flashlight_drain",
+          "op": "percent",
+          "value": -40
+        },
+        {
+          "stat": "flashlight_range",
+          "op": "percent",
+          "value": 25
+        },
+        {
+          "stat": "shadow_weak_sec",
+          "op": "flat",
+          "value": 2
+        },
+        {
+          "stat": "darkness_level",
+          "op": "flat",
+          "value": -1
+        },
+        {
+          "stat": "repair_speed",
+          "op": "percent",
+          "value": 50
+        },
+        {
+          "stat": "device_speed",
+          "op": "percent",
+          "value": 30
+        }
+      ],
+      "moveSpeed": 4.2
     },
     {
       "id": "carpenter",
@@ -39,10 +83,19 @@
       "unlockPhase": "mvp",
       "hp": 110,
       "stamina": 110,
-      "startingItems": ["crowbar", "barricade", "barricade"],
+      "startingItems": [
+        "crowbar",
+        "barricade",
+        "barricade"
+      ],
       "passiveModifiers": [
-        { "stat": "melee_knockback", "op": "percent", "value": 20 }
-      ]
+        {
+          "stat": "melee_knockback",
+          "op": "percent",
+          "value": 20
+        }
+      ],
+      "moveSpeed": 4.2
     },
     {
       "id": "pharmacist",
@@ -51,63 +104,140 @@
       "unlockPhase": "mvp",
       "hp": 95,
       "stamina": 105,
-      "startingItems": ["crowbar", "bandage", "bandage", "bandage"],
+      "startingItems": [
+        "crowbar",
+        "bandage",
+        "bandage",
+        "bandage"
+      ],
       "passiveModifiers": [
-        { "stat": "revive_time", "op": "percent", "value": -40 },
-        { "stat": "revive_hp", "op": "flat", "value": 25 },
-        { "stat": "bandage_heal", "op": "percent", "value": 25 }
-      ]
+        {
+          "stat": "revive_time",
+          "op": "percent",
+          "value": -40
+        },
+        {
+          "stat": "revive_hp",
+          "op": "flat",
+          "value": 25
+        },
+        {
+          "stat": "bandage_heal",
+          "op": "percent",
+          "value": 25
+        }
+      ],
+      "moveSpeed": 4.2
     },
     {
       "id": "baseball_coach",
       "nameKo": "야구부 코치",
       "role": "bruiser",
-      "unlockPhase": "v0.2",
+      "unlockPhase": "unlock",
       "hp": 115,
-      "stamina": 120,
-      "startingItems": ["baseball_bat", "whistle"],
+      "stamina": 115,
+      "moveSpeed": 4.3,
+      "startingItems": [
+        "alu_bat",
+        "bandage"
+      ],
       "passiveModifiers": [
-        { "stat": "melee_knockback", "op": "percent", "value": 35 },
-        { "stat": "throw_range", "op": "percent", "value": 30 }
+        {
+          "stat": "blunt_knockback",
+          "op": "percent",
+          "value": 25
+        },
+        {
+          "stat": "stamina_regen",
+          "op": "percent",
+          "value": 10
+        },
+        {
+          "stat": "blunt_break",
+          "op": "flat",
+          "value": 1
+        }
       ]
     },
     {
       "id": "delivery_rider",
       "nameKo": "배달 라이더",
       "role": "scout",
-      "unlockPhase": "v0.2",
-      "hp": 85,
-      "stamina": 140,
-      "startingItems": ["bike_helmet", "energy_drink"],
+      "unlockPhase": "unlock",
+      "hp": 90,
+      "stamina": 130,
+      "moveSpeed": 4.6,
+      "startingItems": [
+        "combat_knife",
+        "bandage"
+      ],
       "passiveModifiers": [
-        { "stat": "move_speed", "op": "percent", "value": 12 },
-        { "stat": "carry_slots", "op": "flat", "value": 1 }
+        {
+          "stat": "sprint_noise",
+          "op": "percent",
+          "value": -20
+        }
       ]
     },
     {
-      "id": "store_clerk",
+      "id": "mart_clerk",
       "nameKo": "편의점 알바",
       "role": "scavenger",
-      "unlockPhase": "v0.2",
-      "hp": 90,
+      "unlockPhase": "unlock",
+      "hp": 100,
       "stamina": 110,
-      "startingItems": ["box_cutter", "canned_food"],
+      "moveSpeed": 4.3,
+      "startingItems": [
+        "cleaver",
+        "bandage",
+        "bandage"
+      ],
       "passiveModifiers": [
-        { "stat": "search_speed", "op": "percent", "value": 35 },
-        { "stat": "food_effect", "op": "percent", "value": 25 }
+        {
+          "stat": "shop_rare",
+          "op": "flat",
+          "value": 8
+        },
+        {
+          "stat": "search_noise",
+          "op": "percent",
+          "value": -30
+        },
+        {
+          "stat": "search_bonus",
+          "op": "flat",
+          "value": 25
+        }
       ]
     },
     {
       "id": "reserve_instructor",
       "nameKo": "예비군 조교",
       "role": "marksman",
-      "unlockPhase": "v0.2",
-      "hp": 100,
+      "unlockPhase": "unlock",
+      "hp": 110,
       "stamina": 105,
-      "startingItems": ["signal_flare", "ammo_pouch"],
+      "moveSpeed": 4.2,
+      "startingItems": [
+        "riot_baton",
+        "ammo_pack"
+      ],
       "passiveModifiers": [
-        { "stat": "reload_speed", "op": "percent", "value": 25 },
-        { "stat": "recoil", "op": "percent", "value": -20 }
+        {
+          "stat": "gun_interval",
+          "op": "percent",
+          "value": -12
+        },
+        {
+          "stat": "gun_aim",
+          "op": "percent",
+          "value": 20
+        },
+        {
+          "stat": "extraction_aura",
+          "op": "percent",
+          "value": 15
+        }
       ]
     }
   ]

@@ -5,7 +5,11 @@
     { "id": "firefighter", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
     { "id": "electrician", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
     { "id": "carpenter", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
-    { "id": "pharmacist", "side": [8, 23], "front": [0, 22], "back": [0, 24] }
+    { "id": "pharmacist", "side": [8, 23], "front": [0, 22], "back": [0, 24] },
+    { "id": "baseball_coach", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "delivery_rider", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "mart_clerk", "side": [9, 22], "front": [0, 21], "back": [0, 23] },
+    { "id": "reserve_instructor", "side": [9, 22], "front": [0, 21], "back": [0, 23] }
   ],
   "weapons": [
     { "id": "crowbar", "grip": [11, 11], "muzzleOffset": [18, 1] },
@@ -19,6 +23,14 @@
     { "id": "legend_dokkaebi_bat", "grip": [11, 12], "muzzleOffset": [20, 0] },
     { "id": "legend_searchlight", "grip": [16, 11], "muzzleOffset": [20, 1] },
     { "id": "chainsaw", "grip": [14, 10], "muzzleOffset": [22, 0] },
-    { "id": "crossbow", "grip": [15, 10], "muzzleOffset": [20, 4] }
+    { "id": "crossbow", "grip": [15, 10], "muzzleOffset": [20, 4] },
+    { "id": "riot_baton", "grip": [11, 11], "muzzleOffset": [20, 0] },
+    { "id": "cleaver", "grip": [13, 11], "muzzleOffset": [14, 1] },
+    { "id": "stun_baton", "grip": [13, 11], "muzzleOffset": [17, 0] },
+    { "id": "alu_bat", "grip": [11, 12], "muzzleOffset": [21, 0] },
+    { "id": "nailgun", "grip": [14, 10], "muzzleOffset": [16, 4] },
+    { "id": "smg", "grip": [14, 10], "muzzleOffset": [19, 4] },
+    { "id": "bolt_rifle", "grip": [17, 10], "muzzleOffset": [24, 4] },
+    { "id": "molotov", "grip": [14, 11], "muzzleOffset": [17, 0] }
   ]
 }
