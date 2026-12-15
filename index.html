@@ -6,8 +6,9 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="847a29c-dirty.6a9dc2cf">
-<title>BLACKOUT</title>
+<meta name="game-build" content="7f416c7.fb87069b">
+<!-- 보이는 이름은 FUSE 15다. PRODUCT_NAME(BLACKOUT)은 저장 위치와 이어져 있어 바꾸지 않는다. -->
+<title>FUSE 15</title>
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #05070c; overscroll-behavior: none; }
   #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none;
@@ -27,7 +28,7 @@
 <body>
 <canvas id="game" tabindex="-1"></canvas>
 <div id="cover">
-  <h1>BLACKOUT</h1>
+  <h1>FUSE 15</h1>
   <div id="help"></div>
   <div id="track" role="progressbar" aria-label="불러오는 중"><div id="fill"></div></div>
   <button id="start" hidden>시작</button>
@@ -70,17 +71,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/61cfa0604da627af98cd68a6d7d21f28.loader.js";
+  script.src = "Build/d1ec5eb966982d15a7cd232520609c48.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/ad4c188803e456e7f6a672d20ed8ebb5.data.unityweb",
-    frameworkUrl: "Build/712af06a402ce49bca0310f71d7b8d38.framework.js.unityweb",
-    codeUrl: "Build/a03d4647a3385a96d0b504a8acb403bf.wasm.unityweb",
+    dataUrl: "Build/099b9bc87281fa0c7e1981b7df45bc6e.data.unityweb",
+    frameworkUrl: "Build/42a399a1be99274067bde37fb02b5459.framework.js.unityweb",
+    codeUrl: "Build/639d720971196e96e6227fc1879c6093.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "847a29c-dirty.6a9dc2cf",
+    productVersion: "7f416c7.fb87069b",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
