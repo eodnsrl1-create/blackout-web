@@ -11,7 +11,7 @@
       "chaseSpeed": 3.1,
       "telegraphSec": 1.0,
       "triggerRadiusM": 10,
-      "abilityParams": { "meleeDamage": 35, "attackRangeM": 1.2 }
+      "abilityParams": { "meleeDamage": 35, "nightMeleeDamage": 42, "attackRangeM": 1.2 }
     },
     {
       "id": "screamer",

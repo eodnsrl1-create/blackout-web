@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 5,
-  "repair": { "panels": 2, "minGapM": 90, "holdSec": 6.0, "reachM": 2.0, "noiseM": 18 },
+  "schemaVersion": 6,
+  "repair": { "panels": 2, "minGapM": 90, "holdSec": 6.0, "reachM": 2.0, "noiseM": 24 },
   "lockdown": { "minGapM": 40 },
   "ammoBox": { "refillPercent": 50 },
   "search": [
@@ -30,5 +30,25 @@
     "blockades": [0, 1, 2, 3],
     "holdSec": [45, 60, 75, 90]
   },
-  "extraction": { "openSec": 300, "radiusM": 4, "flareNoiseM": 28, "waveSec": 12, "waveSize": [3, 4, 5, 6] }
+  "extraction": { "openSec": 300, "radiusM": 4, "flareNoiseM": 28, "waveSec": 12, "waveSize": [3, 4, 5, 6] },
+  "act2": {
+    "generator": { "holdSec": 35, "reachM": 2.5, "alarmM": 35, "miniWalkers": 4 },
+    "penalty": { "atSec": 600, "darkness": 1 },
+    "devices": { "holdSec": 3, "reachM": 2.5, "powerCap": [2, 3, 3, 3] },
+    "floodlight": { "radiusM": 18, "alarmM": 35, "walkerPercent": 120 },
+    "armory": { "sirenSec": 14, "sirenM": 32, "weapons": [1, 2], "ammoBoxes": 3 },
+    "fridge": { "healPercent": 45, "staminaSec": 20, "fogRadiusM": 10, "fogSec": 20, "fogDamagePerSec": 12, "scrapPercent": 90 },
+    "siren": { "lurePercent": 35, "ragePercent": 20, "rageSpeedPercent": 112 },
+    "booster": { "holdPercent": 70, "wavePercent": 75, "drainPercent": 135 }
+  },
+  "escape": {
+    "waveWalkers": 5, "rageSpeedPercent": 115,
+    "partyWave": [0.56, 1.15, 1.70, 2.25], "partyHp": [0.85, 1.00, 1.18, 1.35], "cap": [55, 62, 69, 75]
+  },
+  "ring": {
+    "minM": 26, "maxM": 45, "perTick": 4,
+    "day": { "target": [24, 32], "everySec": [15, 15], "specialPercent": 0 },
+    "dusk": { "target": [36, 48], "everySec": [10, 10], "specialPercent": 20 },
+    "night": { "target": [50, 65], "everySec": [6, 8], "specialPercent": 15 }
+  }
 }

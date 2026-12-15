@@ -8,13 +8,15 @@
   ],
   "tables": {
     "normal": { "common": 65, "rare": 25, "epic": 8, "legendary": 2 },
-    "highRisk": { "common": 30, "rare": 40, "epic": 22, "legendary": 8 }
+    "highRisk": { "common": 30, "rare": 40, "epic": 22, "legendary": 8 },
+    "armory": { "common": 0, "rare": 60, "epic": 30, "legendary": 10 }
   },
   "spots": [
     { "id": "general_container", "nameKo": "일반 수색 지점", "table": "normal" },
     { "id": "police_armory_locked", "nameKo": "잠긴 치안센터 무기함", "table": "highRisk" },
     { "id": "emergency_vending", "nameKo": "비상 자판기", "table": "highRisk" },
-    { "id": "vending_machine", "nameKo": "길가 자판기", "table": "normal" }
+    { "id": "vending_machine", "nameKo": "길가 자판기", "table": "normal" },
+    { "id": "device_armory", "nameKo": "치안센터 무기고", "table": "armory" }
   ],
   "affixes": [
     { "id": "damage", "nameKo": "피해량", "unit": "percent", "min": 5, "max": 25, "step": 5, "minRarity": "rare", "weight": 12 },
