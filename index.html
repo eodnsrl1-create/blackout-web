@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="15af38c.cdabc20e">
+<meta name="game-build" content="14cb309.d2812d3e">
 <!-- 보이는 이름은 FUSE 15다. PRODUCT_NAME(BLACKOUT)은 저장 위치와 이어져 있어 바꾸지 않는다. -->
 <title>FUSE 15</title>
 <style>
@@ -58,6 +58,15 @@
   addEventListener("mousedown", event => { if (event.button === 1) event.preventDefault(); });
   // 브라우저가 F10으로 메뉴를 여는 것을 막는다.
   addEventListener("keydown", event => { if (event.key === "F10") event.preventDefault(); });
+  // Tab은 게임의 전술 칸 바꾸기다. 게임 중에 초점이 캔버스나 빈 body에 있으면 브라우저가 초점을 옮기지 않게 한다.
+  // HTML 입력란(input·textarea·contenteditable)과 시작 화면의 버튼에서는 Tab이 원래대로 움직인다.
+  function tabGuard(event, at, playing) {
+    if (event.key !== "Tab" || !playing) return false;
+    if (at && at !== canvas && at !== document.body && at !== document.documentElement) return false;
+    event.preventDefault();
+    return true;
+  }
+  addEventListener("keydown", event => tabGuard(event, document.activeElement, $("cover").hidden), true);
 
   $("start").onclick = async () => {
     $("cover").hidden = true;
@@ -71,17 +80,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/6c9ab5645452e48f743c464a1a7ef638.loader.js";
+  script.src = "Build/565f17f12d7383f784ba4edc3db80c7e.loader.js";
   script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/954d9b93b6f1dffa94d58646efd390ec.data.unityweb",
+    dataUrl: "Build/c8a8b2fc8499cfdcea7c8decf50ba06e.data.unityweb",
     frameworkUrl: "Build/9ccbf666a3a6928e882f88770a1dcbc7.framework.js.unityweb",
-    codeUrl: "Build/fb29cb560823369ab944d8d812e8ee5f.wasm.unityweb",
+    codeUrl: "Build/ae6b50be3184cba2ab340cfa6b9b1f40.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "15af38c.cdabc20e",
+    productVersion: "14cb309.d2812d3e",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
