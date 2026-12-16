@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="a7297e4.bd946375">
+<meta name="game-build" content="e1f27ef.5fabd3e7">
 <!-- 보이는 이름은 FUSE 15다. PRODUCT_NAME(BLACKOUT)은 저장 위치와 이어져 있어 바꾸지 않는다. -->
 <title>FUSE 15</title>
 <style>
@@ -22,16 +22,55 @@
   button { font: inherit; font-weight: 700; padding: 12px 28px; border: 0; border-radius: 6px; background: #f59e0b; color: #14100a; }
   button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   #credit { font-size: 12px; color: #99a0b0; }
+  #cover {
+    background: linear-gradient(90deg,rgba(4,10,17,.96),rgba(4,13,22,.69) 39%,transparent 85%),
+      linear-gradient(0deg,#030a12,transparent 24%), #071322 url("title_bg.png") center/cover;
+    align-items: flex-start; text-align: left; padding: 5vh 8vw; gap: clamp(10px,3vh,32px);
+  }
+  h1 { line-height: 1; }
+  h1 img { display:block; width:min(40vw, 55vh, 550px); }
+  #mission { font-weight: 750; font-size:clamp(18px,2vw,32px); line-height:1.4; margin:0; max-width:24em; }
+  #sector { font:bold 13px monospace; letter-spacing:.18em; color:#ffc65d; border-left:4px solid; padding-left:12px; }
+  #actions { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  button { cursor:pointer; border-radius:3px; min-height:44px; padding:10px 22px; }
+  #start { background:#ffb32e; min-width:155px; }
+  #guide { color:white; background:#081320ce; border:1px solid #95a4b2; }
+  button:hover { filter:brightness(1.2); }
+  #credit { position:absolute; bottom:max(12px,env(safe-area-inset-bottom)); left:8vw; color:#c6cfd9; }
+  dialog { background:#091621; color:#f4f3ea; border:1px solid #456075; width:min(84vw,540px); padding:20px; box-sizing:border-box; }
+  dialog::backdrop { background:#020811cc; }
+  #help { line-height:1.9; margin-bottom:16px; }
+  #message { overflow:auto; max-height:25vh; overflow-wrap:anywhere; }
+  @media (orientation:portrait) {
+    #cover { background-image:linear-gradient(0deg,#040b13 10%,#040b13bc 55%,transparent),url("title_bg.png"); justify-content:flex-end; padding-bottom:14vh; }
+    h1 img { width:78vw; }
+    #actions { gap:8px; }
+    button { font-size:14px; padding:9px 12px; }
+  }
+  @media (max-height:480px) {
+    #cover { gap:9px; padding-bottom:10vh; }
+    #credit { font-size:10px; bottom:6px; }
+    h1 img { width:min(40vw,52vh); }
+    button { font-size:14px; padding:7px 16px; }
+  }
   [hidden] { display: none !important; }
 </style>
 </head>
 <body>
 <canvas id="game" tabindex="-1"></canvas>
 <div id="cover">
-  <h1>FUSE 15</h1>
-  <div id="help"></div>
+  <div id="sector">SUWON　 /　 01</div>
+  <h1><img src="title_logo.png" alt="FUSE 15"></h1>
+  <p id="mission"></p>
   <div id="track" role="progressbar" aria-label="불러오는 중"><div id="fill"></div></div>
-  <button id="start" hidden>시작</button>
+  <div id="actions">
+    <button id="start" hidden>시작</button>
+    <button id="guide" aria-haspopup="dialog"></button>
+  </div>
+  <dialog id="manual" aria-labelledby="guide">
+    <div id="help"></div>
+    <form method="dialog"><button id="closeGuide" autofocus></button></form>
+  </dialog>
   <div id="message" role="alert" hidden></div>
   <div id="credit">지도 데이터 © OpenStreetMap contributors (ODbL)</div>
 </div>
@@ -77,6 +116,17 @@
     },
   };
   const say = words[lang] || words.ko;
+  const intro = {
+    ko: ["15분 안에 전력을 복구하고 탈출하라.", "조작법", "닫기"],
+    en: ["Restore power and escape in 15 minutes.", "Controls", "Close"],
+    ja: ["15分以内に電力を復旧して脱出せよ。", "操作方法", "閉じる"],
+    "zh-TW": ["在 15 分鐘內恢復供電並逃離。", "操作說明", "關閉"]
+  };
+  const [mission, guide, close] = intro[lang] || intro.ko;
+  $("mission").textContent = mission;
+  $("guide").textContent = guide;
+  $("closeGuide").textContent = close;
+  $("guide").onclick = () => $("manual").showModal();
   document.documentElement.lang = words[lang] ? lang : "ko";
   $("track").setAttribute("aria-label", say.loading);
   $("start").textContent = touch ? say.startTouch : say.start;
@@ -120,17 +170,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/4e54ffdd20e53a2d497a2c9c77b507c7.loader.js";
+  script.src = "Build/463565b4add90c19162587b774a5e761.loader.js";
   script.onerror = () => fail(say.noFiles);
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/a449ec7c2cee424ddaa3c2f298c659e8.data.unityweb",
-    frameworkUrl: "Build/d6f5b665960a734fa5f54882d067708c.framework.js.unityweb",
-    codeUrl: "Build/17a55d2acdc73e2deff7401dfc69dc28.wasm.unityweb",
+    dataUrl: "Build/f2ab015206bddbbfa51c27ddfbfe01a4.data.unityweb",
+    frameworkUrl: "Build/dc2e802841beaac7c63c2a24ae3e2991.framework.js.unityweb",
+    codeUrl: "Build/f10e5a37628eb40d786f45621d9a4f09.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "a7297e4.bd946375",
+    productVersion: "e1f27ef.5fabd3e7",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
