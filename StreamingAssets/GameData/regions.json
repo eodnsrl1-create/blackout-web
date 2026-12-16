@@ -48,8 +48,15 @@
       "budgetMax": 27,
       "mainMissionId": "ss_restart_factory_generator",
       "extractionType": "rooftop_helicopter",
-      "active": false,
-      "paid": true
+      "active": true,
+      "paid": true,
+      "map": "maps/ss/map_seongsu_500m.json",
+      "grid": "maps/ss/nav_grid.bin",
+      "spawns": "spawns_ss.json",
+      "scene": "Seongsu_Playable",
+      "trim": "Seongsu/seongsu_trim",
+      "lat": 37.5446,
+      "lon": 127.0557
     },
     {
       "code": "TK",
@@ -79,8 +86,15 @@
       "budgetMax": 28,
       "mainMissionId": "vn_close_flood_gates",
       "extractionType": "canal_boat",
-      "active": false,
-      "paid": true
+      "active": true,
+      "paid": true,
+      "map": "maps/vn/map_venice_500m.json",
+      "grid": "maps/vn/nav_grid.bin",
+      "spawns": "spawns_vn.json",
+      "scene": "Venice_Playable",
+      "trim": "Venice/venice_trim",
+      "lat": 45.4371,
+      "lon": 12.3326
     },
     {
       "code": "BK",
@@ -91,8 +105,15 @@
       "budgetMax": 28,
       "mainMissionId": "bk_power_the_bridge",
       "extractionType": "bridge_convoy",
-      "active": false,
-      "paid": true
+      "active": true,
+      "paid": true,
+      "map": "maps/bk/map_brooklyn_500m.json",
+      "grid": "maps/bk/nav_grid.bin",
+      "spawns": "spawns_bk.json",
+      "scene": "Brooklyn_Playable",
+      "trim": "Brooklyn/brooklyn_trim",
+      "lat": 40.6782,
+      "lon": -73.9442
     }
   ]
 }

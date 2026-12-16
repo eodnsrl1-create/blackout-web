@@ -166,6 +166,102 @@
         "lureSec": 6,
         "cooldownSec": 25
       }
+    },
+    "ss": {
+      "fuel": {
+        "carrySpeedPercent": 80,
+        "reachM": 2.0,
+        "generatorReachM": 2.5
+      },
+      "spill": {
+        "burnSec": 6,
+        "zombieDps": 40,
+        "survivorDps": 10,
+        "barrelReachM": 4.0,
+        "flameStepM": 0.5
+      },
+      "crane": {
+        "reachM": 2.5,
+        "cooldownSec": 45,
+        "warnSec": 1.5,
+        "radiusM": 3.5,
+        "damage": 400,
+        "survivorDamage": 40,
+        "noiseM": 30,
+        "coverCells": 2
+      },
+      "forklift": {
+        "periodSec": 40,
+        "warnSec": 2,
+        "speedMps": 12,
+        "hitM": 1.2,
+        "damage": 80,
+        "survivorDamage": 25,
+        "knockM": 3
+      }
+    },
+    "vn": {
+      "tide": {
+        "speedPercent": 80,
+        "noisePercent": 140
+      },
+      "woodBridge": {
+        "loadLimit": 60,
+        "survivorWeight": 2,
+        "zombieWeight": 1,
+        "warnSec": 3
+      },
+      "gondola": {
+        "reachM": 2.5,
+        "tripSec": 8
+      },
+      "bell": {
+        "reachM": 2.5,
+        "cooldownSec": 45,
+        "lureM": 40,
+        "lureSec": 8,
+        "noiseM": 40
+      },
+      "vaporetto": {
+        "defendSec": 45
+      }
+    },
+    "bk": {
+      "carAlarm": {
+        "hitRadiusM": 1.0,
+        "bumpM": 1.0,
+        "lureM": 30,
+        "lureSec": 10,
+        "noiseM": 30
+      },
+      "hydrant": {
+        "hitRadiusM": 0.6,
+        "sprayM": 6,
+        "sec": 8,
+        "pushM": 1.5,
+        "pushEverySec": 0.5
+      },
+      "heli": {
+        "earliestSec": 150,
+        "latestSec": 600,
+        "noiseM": 30,
+        "searchSec": 2,
+        "minRarity": "rare"
+      },
+      "vent": {
+        "periodSec": 30,
+        "sec": 6,
+        "radiusM": 3,
+        "speedPercent": 85,
+        "staggerSec": 7
+      },
+      "siren": {
+        "reachM": 3.0,
+        "cooldownSec": 40,
+        "lureM": 30,
+        "lureSec": 8,
+        "noiseM": 30
+      }
     }
   }
 }
