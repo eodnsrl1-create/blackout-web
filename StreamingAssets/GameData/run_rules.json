@@ -68,5 +68,104 @@
   "multiday": {
     "daySec": 720, "hp": [1.00, 1.18, 1.38, 1.65], "damage": [1.00, 1.12, 1.25, 1.40], "factorSteps": [0, 2, 4, 6],
     "reward": [1.0, 1.6, 2.4, 3.5], "voteSec": 15, "healPercent": 30, "returnHp": 40
+  },
+  "gimmicks": {
+    "common": {
+      "coopRateMultiplier": 2.0,
+      "barrel": {
+        "hitRadiusM": 0.6,
+        "blastM": 4.0,
+        "damage": 120,
+        "survivorDamage": 30,
+        "noiseM": 25,
+        "chainSec": 0.25
+      },
+      "transformer": {
+        "hitRadiusM": 0.6,
+        "stunM": 5.0,
+        "stunSec": 3.0,
+        "noiseM": 18,
+        "rearmSec": 60
+      },
+      "glass": {
+        "hitRadiusM": 0.8,
+        "noiseM": 22
+      },
+      "surge": {
+        "earliestSec": 90,
+        "latestSec": 480,
+        "warnSec": 3,
+        "darkSec": 15,
+        "crateOpenSec": 60,
+        "crateSearchSec": 2,
+        "minRarity": "rare"
+      },
+      "flare": {
+        "dropPercent": 20,
+        "max": 2,
+        "throwM": 8,
+        "sec": 25,
+        "radiusM": 12
+      },
+      "wireTrap": {
+        "dropPercent": 15,
+        "max": 1,
+        "placeM": 0.8,
+        "triggerM": 0.6,
+        "stunSec": 2.5,
+        "alarmM": 12
+      }
+    },
+    "yd": {
+      "stairs": {
+        "upPercent": 90,
+        "downPercent": 105,
+        "dot": 0.3
+      },
+      "fog": {
+        "periodSec": 90,
+        "sec": 20,
+        "sightPercent": 70,
+        "flashlightPercent": 70
+      },
+      "wave": {
+        "periodSec": 45,
+        "warnSec": 3,
+        "coastM": 4,
+        "pushM": 3
+      },
+      "floodlight": {
+        "sec": 20,
+        "radiusM": 20,
+        "noiseM": 20,
+        "cooldownSec": 40,
+        "reachM": 2.5
+      },
+      "pulley": {
+        "reachM": 2.0
+      },
+      "dock": {
+        "moveAfterSec": 30
+      }
+    },
+    "tk": {
+      "breaker": {
+        "holdSec": 4,
+        "reachM": 2.5,
+        "overlapSec": 0.5,
+        "graceSec": 15
+      },
+      "train": {
+        "periodSec": 60,
+        "sec": 10
+      },
+      "vending": {
+        "reachM": 2.5,
+        "noiseM": 12,
+        "lureM": 12,
+        "lureSec": 6,
+        "cooldownSec": 25
+      }
+    }
   }
 }

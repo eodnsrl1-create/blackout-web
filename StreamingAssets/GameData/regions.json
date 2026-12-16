@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "regions": [
     {
       "code": "HG",
@@ -9,7 +9,16 @@
       "budgetMin": 17,
       "budgetMax": 26,
       "mainMissionId": "hg_restore_sluice_power",
-      "extractionType": "fortress_gate"
+      "extractionType": "fortress_gate",
+      "active": true,
+      "paid": false,
+      "map": "maps/map_haenggung_500m.json",
+      "grid": "maps/nav_grid.bin",
+      "spawns": "spawns.json",
+      "scene": "Haenggung_Playable",
+      "trim": "Haenggung/haenggung_trim",
+      "lat": 37.2868,
+      "lon": 127.0155
     },
     {
       "code": "YD",
@@ -19,7 +28,16 @@
       "budgetMin": 17,
       "budgetMax": 27,
       "mainMissionId": "yd_light_the_harbor",
-      "extractionType": "harbor_boat"
+      "extractionType": "harbor_boat",
+      "active": true,
+      "paid": true,
+      "map": "maps/yd/map_yeongdo_500m.json",
+      "grid": "maps/yd/nav_grid.bin",
+      "spawns": "spawns_yd.json",
+      "scene": "Yeongdo_Playable",
+      "trim": "Yeongdo/yeongdo_trim",
+      "lat": 35.0912,
+      "lon": 129.0434
     },
     {
       "code": "SS",
@@ -29,7 +47,9 @@
       "budgetMin": 17,
       "budgetMax": 27,
       "mainMissionId": "ss_restart_factory_generator",
-      "extractionType": "rooftop_helicopter"
+      "extractionType": "rooftop_helicopter",
+      "active": false,
+      "paid": true
     },
     {
       "code": "TK",
@@ -39,7 +59,16 @@
       "budgetMin": 17,
       "budgetMax": 27,
       "mainMissionId": "tk_reopen_rail_crossing",
-      "extractionType": "rail_car"
+      "extractionType": "rail_car",
+      "active": true,
+      "paid": true,
+      "map": "maps/tk/map_shimokita_500m.json",
+      "grid": "maps/tk/nav_grid.bin",
+      "spawns": "spawns_tk.json",
+      "scene": "Shimokita_Playable",
+      "trim": "Shimokita/shimokita_trim",
+      "lat": 35.6616,
+      "lon": 139.668
     },
     {
       "code": "VN",
@@ -49,7 +78,9 @@
       "budgetMin": 18,
       "budgetMax": 28,
       "mainMissionId": "vn_close_flood_gates",
-      "extractionType": "canal_boat"
+      "extractionType": "canal_boat",
+      "active": false,
+      "paid": true
     },
     {
       "code": "BK",
@@ -59,7 +90,9 @@
       "budgetMin": 18,
       "budgetMax": 28,
       "mainMissionId": "bk_power_the_bridge",
-      "extractionType": "bridge_convoy"
+      "extractionType": "bridge_convoy",
+      "active": false,
+      "paid": true
     }
   ]
 }
