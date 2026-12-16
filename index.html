@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="14cb309.d2812d3e">
+<meta name="game-build" content="a7297e4.bd946375">
 <!-- 보이는 이름은 FUSE 15다. PRODUCT_NAME(BLACKOUT)은 저장 위치와 이어져 있어 바꾸지 않는다. -->
 <title>FUSE 15</title>
 <style>
@@ -40,10 +40,50 @@
   const canvas = $("game");
   const touch = matchMedia("(pointer: coarse)").matches;
   const debug = new URLSearchParams(location.search).get("debug") === "1"; // 시험용 조작은 ?debug=1일 때만
+  // 게임의 설정에서 고른 언어(BlackoutPage.jslib가 저장한다). 처음에는 한국어다. 게임 글자는 gamedata/strings.json에 있다.
+  const lang = (() => { try { return localStorage.getItem("fuse15.lang") || "ko"; } catch (error) { return "ko"; } })();
+  const words = {
+    ko: {
+      loading: "불러오는 중", start: "시작", startTouch: "가로 전체 화면으로 시작", credit: "지도 데이터",
+      touch: "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 둘레에 손전등(두 번 누르면 깜빡임)·상호작용·회복·바리케이드, 바깥에 질주·웅크리기<br>위 줄은 밀치기와 전술 아이템(빈 병·조명탄·트랩), 작은 탭으로 바꾸기<br>아래 줄은 붕대 나누기, 무전 핑, 픽토그램 4종",
+      touchDebug: ", 시계는 시간 넘기기(테스트용)", touchEnd: "<br>설정은 그래픽·언어, 버그는 지금 상태를 복사",
+      pc: "WASD 이동, Shift 질주, Ctrl 웅크리기, 마우스 조준<br>좌클릭 / Space 공격, 우클릭 / F 손전등(두 번 누르면 깜빡임)<br>E 상호작용(길게 누름), R 붕대 회복, C 바리케이드, V 밀치기, X 드롭<br>G 전술 아이템(빈 병·조명탄·트랩) 쓰기, Tab / 휠로 바꾸기<br>Q / 휠클릭 무전 핑, 1~4 픽토그램",
+      pcDebug: ", T 시간 넘기기(테스트용)", pcEnd: "<br>ESC 설정, F10 버그 정보 복사",
+      noFiles: "게임 파일을 받지 못했습니다. 새로고침해 주세요.", noRun: "이 브라우저에서 실행하지 못했습니다: ",
+    },
+    en: {
+      loading: "Loading", start: "Start", startTouch: "Start in landscape full screen", credit: "Map data",
+      touch: "Drag left to move, drag right to aim<br>Big button attacks; around it flashlight (double-tap to flicker) · interact · heal · barricade; outside sprint · crouch<br>Top row: shove and tactical items (bottle · flare · trap), small tab to switch<br>Bottom row: share bandage, radio ping, 4 pictograms",
+      touchDebug: ", clock skips time (test)", touchEnd: "<br>Settings: graphics · language. Bug copies the current state",
+      pc: "WASD move, Shift sprint, Ctrl crouch, mouse aim<br>Left click / Space attack, right click / F flashlight (double-press to flicker)<br>E interact (hold), R heal with bandage, C barricade, V shove, X drop<br>G use tactical item (bottle · flare · trap), Tab / wheel to switch<br>Q / wheel click radio ping, 1–4 pictograms",
+      pcDebug: ", T skip time (test)", pcEnd: "<br>ESC settings, F10 copy bug info",
+      noFiles: "Could not download the game files. Please refresh.", noRun: "Could not run in this browser: ",
+    },
+    ja: {
+      loading: "読み込み中", start: "スタート", startTouch: "横向き全画面でスタート", credit: "地図データ",
+      touch: "左をドラッグで移動、右をドラッグで照準<br>大きいボタンで攻撃、周りに懐中電灯（2回押すと点滅）・調べる・回復・バリケード、外側にダッシュ・しゃがみ<br>上の列は突き飛ばしと戦術アイテム（空き瓶・照明弾・トラップ）、小さいタブで切替<br>下の列は包帯を渡す、無線ピン、ピクトグラム4種",
+      touchDebug: "、時計で時間を進める（テスト用）", touchEnd: "<br>設定はグラフィック・言語、バグは今の状態をコピー",
+      pc: "WASD 移動、Shift ダッシュ、Ctrl しゃがみ、マウスで照準<br>左クリック / Space 攻撃、右クリック / F 懐中電灯（2回押すと点滅）<br>E 調べる（長押し）、R 包帯で回復、C バリケード、V 突き飛ばし、X 置く<br>G 戦術アイテム（空き瓶・照明弾・トラップ）を使う、Tab / ホイールで切替<br>Q / ホイールクリック 無線ピン、1〜4 ピクトグラム",
+      pcDebug: "、T 時間を進める（テスト用）", pcEnd: "<br>ESC 設定、F10 バグ情報をコピー",
+      noFiles: "ゲームファイルを受け取れませんでした。再読み込みしてください。", noRun: "このブラウザでは実行できませんでした: ",
+    },
+    "zh-TW": {
+      loading: "載入中", start: "開始", startTouch: "以橫向全螢幕開始", credit: "地圖資料",
+      touch: "拖曳左側移動，拖曳右側瞄準<br>大按鈕攻擊，周圍為手電筒（按兩下閃爍）・互動・治療・路障，外側為衝刺・蹲下<br>上排為推開與戰術道具（空瓶・照明彈・陷阱），點小分頁切換<br>下排為分給繃帶、無線標記、4 種圖示",
+      touchDebug: "，時鐘可快轉時間（測試用）", touchEnd: "<br>設定可調畫質・語言，回報會複製目前狀態",
+      pc: "WASD 移動，Shift 衝刺，Ctrl 蹲下，滑鼠瞄準<br>左鍵 / Space 攻擊，右鍵 / F 手電筒（按兩下閃爍）<br>E 互動（長按），R 繃帶治療，C 路障，V 推開，X 丟棄<br>G 使用戰術道具（空瓶・照明彈・陷阱），Tab / 滾輪切換<br>Q / 滾輪點擊 無線標記，1～4 圖示",
+      pcDebug: "，T 快轉時間（測試用）", pcEnd: "<br>ESC 設定，F10 複製錯誤資訊",
+      noFiles: "無法下載遊戲檔案，請重新整理。", noRun: "無法在此瀏覽器執行：",
+    },
+  };
+  const say = words[lang] || words.ko;
+  document.documentElement.lang = words[lang] ? lang : "ko";
+  $("track").setAttribute("aria-label", say.loading);
+  $("start").textContent = touch ? say.startTouch : say.start;
+  $("credit").textContent = say.credit + " © OpenStreetMap contributors (ODbL)";
   $("help").innerHTML = touch
-    ? "왼쪽을 끌어 이동, 오른쪽을 끌어 조준<br>큰 버튼은 공격, 둘레에 손전등(두 번 누르면 깜빡임)·상호작용·회복·바리케이드, 바깥에 질주·웅크리기<br>위 줄은 밀치기와 전술 아이템(빈 병·조명탄·트랩), 작은 탭으로 바꾸기<br>아래 줄은 붕대 나누기, 무전 핑, 픽토그램 4종" + (debug ? ", 시계는 시간 넘기기(테스트용)" : "") + "<br>설정은 그래픽, 버그는 지금 상태를 복사"
-    : "WASD 이동, Shift 질주, Ctrl 웅크리기, 마우스 조준<br>좌클릭 / Space 공격, 우클릭 / F 손전등(두 번 누르면 깜빡임)<br>E 상호작용(길게 누름), R 붕대 회복, C 바리케이드, V 밀치기, X 드롭<br>G 전술 아이템(빈 병·조명탄·트랩) 쓰기, Tab / 휠로 바꾸기<br>Q / 휠클릭 무전 핑, 1~4 픽토그램" + (debug ? ", T 시간 넘기기(테스트용)" : "") + "<br>ESC 설정, F10 버그 정보 복사";
-  if (touch) $("start").textContent = "가로 전체 화면으로 시작";
+    ? say.touch + (debug ? say.touchDebug : "") + say.touchEnd
+    : say.pc + (debug ? say.pcDebug : "") + say.pcEnd;
 
   function fail(text) {
     $("cover").hidden = false;
@@ -80,17 +120,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/565f17f12d7383f784ba4edc3db80c7e.loader.js";
-  script.onerror = () => fail("게임 파일을 받지 못했습니다. 새로고침해 주세요.");
+  script.src = "Build/4e54ffdd20e53a2d497a2c9c77b507c7.loader.js";
+  script.onerror = () => fail(say.noFiles);
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/c8a8b2fc8499cfdcea7c8decf50ba06e.data.unityweb",
-    frameworkUrl: "Build/9ccbf666a3a6928e882f88770a1dcbc7.framework.js.unityweb",
-    codeUrl: "Build/ae6b50be3184cba2ab340cfa6b9b1f40.wasm.unityweb",
+    dataUrl: "Build/a449ec7c2cee424ddaa3c2f298c659e8.data.unityweb",
+    frameworkUrl: "Build/d6f5b665960a734fa5f54882d067708c.framework.js.unityweb",
+    codeUrl: "Build/17a55d2acdc73e2deff7401dfc69dc28.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "14cb309.d2812d3e",
+    productVersion: "a7297e4.bd946375",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
@@ -99,7 +139,7 @@
       $("track").hidden = true;
       $("start").hidden = false;
     })
-    .catch(error => fail("이 브라우저에서 실행하지 못했습니다: " + error));
+    .catch(error => fail(say.noRun + error));
   document.body.appendChild(script);
 </script>
 </body>
