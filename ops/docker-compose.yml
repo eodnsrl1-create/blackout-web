@@ -1,0 +1,22 @@
+# BLACKOUT 멀티 서버 — NAS 자동 배포용. blackout-install이 /volume1/docker/blackout/deploy/docker-compose.yml로 둔다.
+# 이미지 줄의 sha-xxxxxxx는 blackout-update가 바꾼다. 손으로 고치지 않는다.
+# 같은 NAS의 다른 게임(2567, 2568)과 이름·네트워크·포트를 나누지 않는다. --remove-orphans는 쓰지 않는다.
+# 프로젝트 이름(blackout)과 서비스 이름(server)은 예전 server/docker-compose.yml과 같아서, 처음 올리면 예전 컨테이너를 바꿔 끼운다.
+name: blackout
+services:
+  server:
+    image: ghcr.io/eodnsrl1-create/blackout-server:sha-0000000
+    container_name: blackout-server
+    init: true
+    restart: unless-stopped
+    ports:
+      # NAS 안에서만 연다. 바깥 접속은 tailscale serve가 받는다(server/README.md).
+      - "127.0.0.1:2569:2569"
+    volumes:
+      - /volume1/docker/blackout/data:/app/data
+    mem_limit: 512m
+    networks:
+      - blackout
+networks:
+  blackout:
+    driver: bridge
