@@ -371,6 +371,8 @@
     "hud.target_generator_b": {"ko": "발전기 B", "en": "Generator B", "ja": "発電機 B", "zh-TW": "發電機 B"},
     "hud.target_hold_sluice_panel": {"ko": "수문 배전함 35초 지키기", "en": "Hold sluice panel 35s", "ja": "水門配電盤を35秒防衛", "zh-TW": "堅守水門配電箱 35秒"},
     "hud.target_hold_vaporetto_pier": {"ko": "바포레토 선착장 {0}초 지키기", "en": "Hold vaporetto pier {0}s", "ja": "ヴァポレット船着き場を{0}秒防衛", "zh-TW": "堅守水上巴士碼頭 {0}秒"},
+    "hud.exit_reserve": {"ko": "긴급! 탈출 방어 {0}초 필요", "en": "Hurry! Extraction takes {0}s", "ja": "急げ! 脱出防衛に{0}秒必要", "zh-TW": "加快! 撤離需防守{0}秒"},
+    "hud.optional_route": {"ko": "선택 · {0}", "en": "Optional · {0}", "ja": "選択 · {0}", "zh-TW": "可選 · {0}"},
     "hud.target_until_activation": {"ko": "가동까지 {0} · {1}", "en": "Active in {0} · {1}", "ja": "起動まで {0} · {1}", "zh-TW": "距離啟動 {0} · {1}"},
     "hud.train_passing_noise_zero": {"ko": "전철 통과 — 소음 0 ({0}초)", "en": "Train passing — noise 0 ({0}s)", "ja": "電車通過 — 騒音 0 ({0}秒)", "zh-TW": "電車經過 — 噪音 0 ({0}秒)"},
     "hud.traps_count": {"ko": " · 트랩 {0}", "en": " · Trap {0}", "ja": " · トラップ {0}", "zh-TW": " · 陷阱 {0}"},
