@@ -361,6 +361,7 @@
     "hud.status_downed_bleedout": {"ko": "빈사 · {0}초 안에 소생 필요", "en": "Downed · Revive in {0}s", "ja": "瀕死 · {0}秒以内に蘇生が必要", "zh-TW": "瀕死 · 需在{0}秒內救起"},
     "hud.surge_dark_countdown": {"ko": "정전 급습 암전 {0}초", "en": "Blackout surge dark {0}s", "ja": "停電急襲 暗転 {0}秒", "zh-TW": "停電突襲全暗 {0}秒"},
     "hud.surge_warn_countdown": {"ko": "정전 급습 경고 {0}초", "en": "Blackout surge in {0}s", "ja": "停電急襲警告 {0}秒", "zh-TW": "停電突襲預警 {0}秒"},
+    "hud.workers": {"ko": " · {0}명", "en": " · {0} working", "ja": " · {0}人", "zh-TW": " · {0}人"},
     "hud.target_ally_downed": {"ko": "{0} 빈사 {1}초", "en": "{0} downed {1}s", "ja": "{0} 瀕死 {1}秒", "zh-TW": "{0} 瀕死 {1}秒"},
     "hud.target_breaker_a": {"ko": "차단기 A", "en": "Breaker A", "ja": "ブレーカー A", "zh-TW": "斷路器 A"},
     "hud.target_breaker_b": {"ko": "차단기 B", "en": "Breaker B", "ja": "ブレーカー B", "zh-TW": "斷路器 B"},
