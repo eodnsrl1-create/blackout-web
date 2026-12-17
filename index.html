@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#05070c">
 <!-- 비어 있으면 이 페이지를 연 호스트의 2569에 접속한다. tools/web이 올리거나 열 때 채운다. -->
 <meta name="game-server" content="https://dnsrl.taild67872.ts.net:10000/blackout">
-<meta name="game-build" content="ffee97d.691245ad">
+<meta name="game-build" content="3fe0df9.e57aa229">
 <!-- 보이는 이름은 FUSE 15다. PRODUCT_NAME(BLACKOUT)은 저장 위치와 이어져 있어 바꾸지 않는다. -->
 <title>FUSE 15</title>
 <style>
@@ -170,17 +170,17 @@
   };
 
   const script = document.createElement("script");
-  script.src = "Build/e1e666d218b0e20b67fee873d515854b.loader.js";
+  script.src = "Build/f6f48781c07c08bb8d4b32e246866d7b.loader.js";
   script.onerror = () => fail(say.noFiles);
   script.onload = () => createUnityInstance(canvas, {
     arguments: [],
-    dataUrl: "Build/b4fc06e19f05c5d6175812794cffe4f6.data.unityweb",
-    frameworkUrl: "Build/2fe7f83ec5a172d69108720e97a417bd.framework.js.unityweb",
-    codeUrl: "Build/b1b90d5f46cba90e60ec966bfead2da8.wasm.unityweb",
+    dataUrl: "Build/0864c7a33a19e182b969bb433c119fb6.data.unityweb",
+    frameworkUrl: "Build/e1b821353ebd1908d109f5359d19c4bc.framework.js.unityweb",
+    codeUrl: "Build/950d92056807f65a03e0677dc1749f8b.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "DefaultCompany",
     productName: "BLACKOUT",
-    productVersion: "ffee97d.691245ad",
+    productVersion: "3fe0df9.e57aa229",
     // 고해상도 폰에서 프레임이 떨어지지 않게 렌더 해상도를 제한한다.
     devicePixelRatio: Math.min(devicePixelRatio, 1.5),
   }, progress => { $("fill").style.width = progress * 100 + "%"; })
