@@ -537,6 +537,7 @@
     "mission.vaporetto_arrived_blackout": {"ko": "바포레토 도착 · 일대 정전", "en": "Vaporetto arrived · Area blackout", "ja": "ヴァポレット到着 · 一帯停電", "zh-TW": "水上巴士抵達 · 區域停電"},
     "mission.vaporetto_called_hold": {"ko": "바포레토 호출 · {0}초 지키기", "en": "Vaporetto called · Hold {0}s", "ja": "ヴァポレット要請 · {0}秒防衛", "zh-TW": "呼叫水上巴士 · 堅守{0}秒"},
     "mission.wait_vaporetto_at_pier": {"ko": "선착장에서 바포레토를 {0}초 기다리기", "en": "Wait {0}s for vaporetto at pier", "ja": "船着き場でヴァポレットを{0}秒待つ", "zh-TW": "在碼頭等待水上巴士 {0}秒"},
+    "hud.revive_retry": {"ko": "소생 중단! {0}다시 길게 눌러 소생", "en": "Revive interrupted! Hold {0}again", "ja": "蘇生中断! {0}再度長押し", "zh-TW": "救起中斷! {0}再次長按"},
     "mission.work_interrupted_resume": {"ko": "작업 중단! 다시 눌러 이어 하기", "en": "Interrupted! Hold again to resume", "ja": "作業中断! 再押下で再開", "zh-TW": "作業中斷! 再按繼續"},
     "net.cannot_create_room": {"ko": "지금은 방을 만들 수 없습니다", "en": "Cannot create room right now", "ja": "現在ルームを作成できません", "zh-TW": "目前無法建立房間"},
     "net.dead_status": {"ko": "사망", "en": "Dead", "ja": "死亡", "zh-TW": "死亡"},
