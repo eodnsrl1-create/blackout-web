@@ -2,6 +2,13 @@
   "schemaVersion": 1,
   "languages": ["ko", "en", "ja", "zh-TW"],
   "strings": {
+    "pulse.ready": {"ko": "{0}  2연속 방전 · 7m", "en": "{0}  Double pulse · 7m", "ja": "{0}  2連放電 · 7m", "zh-TW": "{0}  連續放電 · 7m"},
+    "pulse.active": {"ko": "방전 중 · 6초 제압", "en": "Pulse · 6s zone", "ja": "放電中 · 6秒停止", "zh-TW": "放電中 · 6秒"},
+    "pulse.next": {"ko": "다음 방전 · {0}단계", "en": "Next pulse · Stage {0}", "ja": "次の放電 · 第{0}段階", "zh-TW": "下次放電 · 第{0}階段"},
+    "pulse.rescue": {"ko": "방전 중 · 동료 소생", "en": "Pulse · Revive now", "ja": "放電中 · 仲間を蘇生", "zh-TW": "放電中 · 救起隊友"},
+    "pulse.final": {"ko": "방전 끝 · 탈출 지점 사수", "en": "Hold the line", "ja": "放電終了 · 守り切れ", "zh-TW": "放電結束 · 堅守"},
+    "pulse.hit": {"ko": "화홍문 방전 · 6초", "en": "Gate pulse · 6s", "ja": "水門放電 · 6秒", "zh-TW": "水門放電 · 6秒"},
+    "pulse.wave": {"ko": "다음 공세 워커 감소", "en": "Fewer walkers next wave", "ja": "次の増援 · ウォーカー -45%", "zh-TW": "下一波 · 行屍 -45%"},
     "indoor.breach": {"ko": "정문 깨짐", "en": "Door breached", "ja": "ドア破損", "zh-TW": "門已破損"},
     "indoor.door": {"ko": "정문 내구도 {0}%", "en": "Door {0}%", "ja": "ドア {0}%", "zh-TW": "門 {0}%"},
     "indoor.quiet": {"ko": "수색 소음 -35%", "en": "Search noise -35%", "ja": "探索音 -35%", "zh-TW": "搜索聲 -35%"},
