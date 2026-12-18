@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "languages": ["ko", "en", "ja", "zh-TW"],
   "strings": {
+    "intro.fuse_direction": {"ko":"금색 표시를 따라 퓨즈 상자로 이동","en":"Follow gold marks to the fuse box","ja":"金色の表示でヒューズボックスへ","zh-TW":"依金色箭頭前往保險絲箱"},
     "rally.empty": {"ko":"구조 방전 소진","en":"Aid spent","ja":"救助終了","zh-TW":"救援用盡"},
     "rally.move": {"ko":"엄호 2.5m","en":"Cover 2.5m","ja":"援護 2.5m","zh-TW":"援護 2.5m"},
     "rally.covering": {"ko":"엄호 중","en":"Covering","ja":"援護中","zh-TW":"援護中"},
