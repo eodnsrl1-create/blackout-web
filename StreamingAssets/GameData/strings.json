@@ -2,6 +2,11 @@
   "schemaVersion": 1,
   "languages": ["ko", "en", "ja", "zh-TW"],
   "strings": {
+    "rally.empty": {"ko":"구조 방전 소진","en":"Aid spent","ja":"救助終了","zh-TW":"救援用盡"},
+    "rally.move": {"ko":"엄호 2.5m","en":"Cover 2.5m","ja":"援護 2.5m","zh-TW":"援護 2.5m"},
+    "rally.covering": {"ko":"엄호 중","en":"Covering","ja":"援護中","zh-TW":"援護中"},
+    "rally.ready": {"ko":"구조 방전 {0}회","en":"Aid {0}","ja":"救助 {0}","zh-TW":"救援 {0}"},
+    "rally.left": {"ko":"방전 대기 {0}회","en":"Aid wait {0}","ja":"救助待機 {0}","zh-TW":"救援待機 {0}"},
     "pulse.ready": {"ko": "{0}  2연속 방전 · 7m", "en": "{0}  Double pulse · 7m", "ja": "{0}  2連放電 · 7m", "zh-TW": "{0}  連續放電 · 7m"},
     "pulse.active": {"ko": "방전 중 · 6초 제압", "en": "Pulse · 6s zone", "ja": "放電中 · 6秒停止", "zh-TW": "放電中 · 6秒"},
     "pulse.next": {"ko": "다음 방전 · {0}단계", "en": "Next pulse · Stage {0}", "ja": "次の放電 · 第{0}段階", "zh-TW": "下次放電 · 第{0}階段"},
